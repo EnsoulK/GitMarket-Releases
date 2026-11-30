@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "repo": "MuntashirAkon/AppManager"
- },
- {
   "date": "2026-11-17",
   "repo": "Notsfsssf/pixez-flutter"
  },
@@ -54,5 +50,9 @@
  {
   "date": "2026-11-29",
   "repo": "MetrolistGroup/Metrolist"
+ },
+ {
+  "date": "2026-11-30",
+  "repo": "mornyeapp/Mornye"
  }
 ]

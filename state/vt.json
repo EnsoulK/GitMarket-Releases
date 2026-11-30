@@ -1535,7 +1535,7 @@
  },
  "3c8834e21772f02717c46b8c3d7ff0222e1ac67ad4c6f5809bca147355ca3e17": {
   "vt": null,
-  "vtAt": "2026-11-29",
+  "vtAt": "2026-11-30",
   "attested": false,
   "attAt": "2026-11-19"
  },
@@ -1957,7 +1957,7 @@
  },
  "b613c318bf6e5a9ed0307629d383c9ad36e6fc9769766adeabb57c937c900090": {
   "vt": null,
-  "vtAt": "2026-11-29",
+  "vtAt": "2026-11-30",
   "attested": false,
   "attAt": "2026-11-24"
  },
@@ -2199,7 +2199,7 @@
  },
  "6dacfdacecbcff68ecc8dbc0537b58f45c4e9e652f74bee8333aee0f20e0b8aa": {
   "vt": null,
-  "vtAt": "2026-11-29",
+  "vtAt": "2026-11-30",
   "attested": false,
   "attAt": "2026-11-27"
  },
@@ -2245,7 +2245,7 @@
  },
  "7cf723bf27dd8703681590c394986223df86bae12bae46a3d5e2b154b365b04a": {
   "vt": null,
-  "vtAt": "2026-11-29",
+  "vtAt": "2026-11-30",
   "attested": false,
   "attAt": "2026-11-28"
  },
@@ -2301,7 +2301,7 @@
  },
  "e1120011d35f9f7a5bb3c82079136899816cdc9f463c0c37cb85a3711dcf267d": {
   "vt": null,
-  "vtAt": "2026-11-29",
+  "vtAt": "2026-11-30",
   "attested": false,
   "attAt": "2026-11-29"
  },
@@ -2334,5 +2334,67 @@
   "vtAt": "2026-11-29",
   "attested": false,
   "attAt": "2026-11-29"
+ },
+ "705a2e432afd51dbd51b26b49d117020a1801c06de17ce3b5fc1612acf112c97": {
+  "vt": {
+   "malicious": 1,
+   "suspicious": 0,
+   "engines": 59
+  },
+  "vtAt": "2026-11-30",
+  "attested": false,
+  "attAt": "2026-11-30"
+ },
+ "26e6931e915891c1b0353126e367741148cf3abed2be6ef0763fa435496bbd3f": {
+  "vt": null,
+  "vtAt": "2026-11-30",
+  "attested": false,
+  "attAt": "2026-11-30"
+ },
+ "bd9572f4035c7a2ab9f4c0a3619adc5d211b9146fe7ef07111a260ebde14cb57": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 65
+  },
+  "vtAt": "2026-11-30",
+  "attested": true,
+  "attAt": "2026-11-30"
+ },
+ "07597727b80739bdd1730b0b7743b8b91ada5c8fad3e4d576fb4918558515fb6": {
+  "vt": null,
+  "vtAt": "2026-11-30",
+  "attested": false,
+  "attAt": "2026-11-30"
+ },
+ "5c533403116d46c413a591e7ebfdabab5f9c1f889f2b644c2c475b6f8c64ebc1": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 53
+  },
+  "vtAt": "2026-11-30",
+  "attested": false,
+  "attAt": "2026-11-30"
+ },
+ "fc8e9835805b78a46cec212df47c8cfd7c6253e7b23508ece9e8cd3c6e56f963": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 66
+  },
+  "vtAt": "2026-11-30",
+  "attested": false,
+  "attAt": "2026-11-30"
+ },
+ "f50790bb3060945632280308c0d30f3cc4df6aa09b2d57e87acf694b4ec9f1c6": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 62
+  },
+  "vtAt": "2026-11-30",
+  "attested": false,
+  "attAt": "2026-11-30"
  }
 }
