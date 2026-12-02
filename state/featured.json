@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "repo": "Predidit/Kazumi"
- },
- {
-  "date": "2026-11-19",
-  "repo": "organicmaps/organicmaps"
- },
- {
   "date": "2026-11-20",
   "repo": "ccch1mneyyy/dsh-Go"
  },
@@ -54,5 +46,9 @@
  {
   "date": "2026-12-01",
   "repo": "bmax121/APatch"
+ },
+ {
+  "date": "2026-12-03",
+  "repo": "ersinkoc/phonebox"
  }
 ]
