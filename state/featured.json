@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "repo": "ccch1mneyyy/dsh-Go"
- },
- {
   "date": "2026-11-21",
   "repo": "librepods-org/librepods"
  },
@@ -50,5 +46,9 @@
  {
   "date": "2026-12-03",
   "repo": "ersinkoc/phonebox"
+ },
+ {
+  "date": "2026-12-04",
+  "repo": "InfinityLoop1308/PipePipe"
  }
 ]
