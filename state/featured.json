@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "repo": "lollipopkit/flutter_server_box"
- },
- {
   "date": "2026-11-23",
   "repo": "namidaco/namida"
  },
@@ -50,5 +46,9 @@
  {
   "date": "2026-12-05",
   "repo": "Notsfsssf/pixez-flutter"
+ },
+ {
+  "date": "2026-12-06",
+  "repo": "thtbee/nectarlink"
  }
 ]
