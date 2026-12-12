@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "repo": "maxrave-dev/SimpMusic"
- },
- {
   "date": "2026-11-29",
   "repo": "MetrolistGroup/Metrolist"
  },
@@ -50,5 +46,9 @@
  {
   "date": "2026-12-11",
   "repo": "Predidit/Kazumi"
+ },
+ {
+  "date": "2026-12-12",
+  "repo": "super-productivity/super-productivity"
  }
 ]
