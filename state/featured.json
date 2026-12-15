@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "repo": "bmax121/APatch"
- },
- {
   "date": "2026-12-03",
   "repo": "ersinkoc/phonebox"
  },
@@ -50,5 +46,9 @@
  {
   "date": "2026-12-14",
   "repo": "bitwarden/android"
+ },
+ {
+  "date": "2026-12-15",
+  "repo": "lollipopkit/flutter_server_box"
  }
 ]
