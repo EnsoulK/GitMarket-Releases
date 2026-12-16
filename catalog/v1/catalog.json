@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-12-15T22:57:51+09:00",
- "featured": "lollipopkit/flutter_server_box",
+ "generatedAt": "2026-12-16T17:36:08+09:00",
+ "featured": "tonyantony300/dashbeam",
  "themes": [
   {
    "id": "ad-free-media",
@@ -37,6 +37,7 @@
    "apps": [
     "team-spotube/spotube",
     "GopeedLab/gopeed",
+    "ComicSparks/pikapika",
     "peetzweg/opendisplay",
     "InfinityLoop1308/PipePipe",
     "deniscerri/ytdlnis",
@@ -52,6 +53,7 @@
    "title": "개인정보 지키기",
    "subtitle": "추적과 감시를 막아 주는 앱",
    "apps": [
+    "ente/ente",
     "TeamNewPipe/NewPipe",
     "MorpheApp/morphe-manager",
     "microg/GmsCore",
@@ -70,8 +72,7 @@
     "niedev/RTranslator",
     "mullvad/mullvadvpn-app",
     "AdAway/AdAway",
-    "florisboard/florisboard",
-    "FossifyOrg/Camera"
+    "florisboard/florisboard"
    ]
   },
   {
@@ -79,8 +80,8 @@
    "title": "폰 관리 도구",
    "subtitle": "백업·권한·앱 관리를 돕는 도구",
    "apps": [
+    "ccch1mneyyy/dsh-Go",
     "gkd-kit/gkd",
-    "ersinkoc/phonebox",
     "d4rken-org/sdmaid-se",
     "bmax121/APatch",
     "rddmwmddr/android-ad-cleaner",
@@ -96,9 +97,9 @@
     "thtbee/nectarlink",
     "LibChecker/LibChecker",
     "wxxsfxyzm/InstallerX-Revived",
-    "wangzan101/Mika",
     "ReVanced/revanced-manager",
-    "pppscn/SmsForwarder"
+    "pppscn/SmsForwarder",
+    "XayahSuSuSu/Android-DataBackup"
    ]
   },
   {
@@ -134,6 +135,7 @@
    "title": "파일·사진 관리",
    "subtitle": "파일과 사진을 깔끔하게 다루는 앱",
    "apps": [
+    "plainhub/plain-app",
     "InukaAsith/TwinDesk",
     "TeamAmaze/AmazeFileManager",
     "deckerst/aves",
@@ -151,7 +153,6 @@
    "apps": [
     "koreader/koreader",
     "ReadYouApp/ReadYou",
-    "fumiama/copymanga",
     "xiaojieonly/Ehviewer_CN_SXJ",
     "mihonapp/mihon",
     "readrops/Readrops",
@@ -163,6 +164,7 @@
    "title": "보안·인증",
    "subtitle": "2단계 인증과 비밀번호를 지키는 앱",
    "apps": [
+    "ente/ente",
     "bitwarden/android",
     "Kunzisoft/KeePassDX",
     "beemdevelopment/Aegis",
@@ -178,6 +180,7 @@
     "net-merge/net-merge",
     "duckduckgo/Android",
     "txthinking/brook",
+    "ProtonVPN/android-app",
     "emanuele-f/PCAPdroid",
     "guardianproject/orbot-android",
     "celzero/rethink-app",
@@ -196,7 +199,7 @@
    "name": "rustdesk",
    "owner": "rustdesk",
    "avatarUrl": "https://avatars.githubusercontent.com/u/71636191?v=4",
-   "stars": 135524,
+   "stars": 135682,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -290,7 +293,7 @@
    },
    "themes": [],
    "cardTag": "1.5.5",
-   "score": 8.5937,
+   "score": 8.5887,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -314,7 +317,7 @@
    "name": "dsh-Go",
    "owner": "ccch1mneyyy",
    "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4",
-   "stars": 55950,
+   "stars": 57766,
    "license": "AGPL-3.0",
    "topics": [
     "ai-agent",
@@ -329,17 +332,16 @@
     "flutter",
     "llm"
    ],
-   "latestTag": "v1.9.2",
-   "latestDate": "2026-12-13",
+   "latestTag": "v2.0.0",
+   "latestDate": "2026-12-15",
    "apkCount": 1,
    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-   "summaryKo": "안드로이드에서 DeepSeek Harness를 실행하고 관리하는 앱",
+   "summaryKo": "DeepSeek Harness를 모바일에서 쓸 수 있는 오픈소스 앱",
    "notesKo": {
-    "tag": "v1.9.2",
+    "tag": "v2.0.0",
     "lines": [
-     "네트워크 전환 후 远程 연결이 자동으로 복구되도록 수정했습니다.",
-     "MCP 서버 및 연결어 계정 설정 기능을 앱 내로 이동했습니다.",
-     "업그레이드 후 잔류 잠금으로 인해 멈추는 현상을 해결했습니다."
+     "DSH Go가 2.0.0 버전으로 대규모 업데이트되었습니다.",
+     "클라우드 에이전트 및 ACP 스마트 에이전트 연동을 지원합니다."
     ]
    },
    "screenshots": [
@@ -349,75 +351,88 @@
     "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/HEAD/docs/assets/f-web-zh-light.webp"
    ],
    "card": {
-    "oneLiner": "안드로이드에서 DeepSeek Harness를 실행하고 관리하는 앱",
-    "forWhom": "DeepSeek Harness를 모바일에서 쓰거나 원격으로 제어하고 싶은 사용자",
+    "oneLiner": "DeepSeek Harness를 모바일에서 쓸 수 있는 오픈소스 앱",
+    "forWhom": "안드로이드, iOS, 鸿蒙 기기에서 DSH를 쓰려는 사용자",
     "features": [
-     "기기 내에서 Ubuntu와 런타임 환경을 직접 실행",
-     "SSH 또는 원격 연결을 통해 컴퓨터의 호스트 제어",
-     "채팅, 음소거, 이미지 전송 및 모바일 화면 제어 기능"
+     "안드로이드·iOS·鸿蒙 멀티플랫폼 지원",
+     "내장 엔진을 통한本机 실행 및 원격 제어",
+     "AI 에이전트와 대화하며 작업 수행"
     ],
     "howToStart": [
-     "릴리스 페이지에서 본인 기기에 맞는 APK 파일을 내려받아 설치합니다.",
-     "앱을 실행한 뒤 로컬 엔진 또는 원격 호스트 연결 방식을 선택합니다.",
-     "채팅창에서 대화를 시작하거나 필요에 따라 설정을 조정합니다."
+     "GitHub Releases에서 기기에 맞는 설치 파일을 내려받습니다.",
+     "앱을 설치한 후 안내에 따라 초기 설정을 진행합니다.",
+     "사용법을 참고하여 로컬 또는 원격으로 에이전트를 연결합니다."
     ],
     "praise": [
      {
-      "text": "모바일 환경에서 에이전트를 직접 돌릴 수 있어 편리합니다.",
-      "source": "GitHub 이슈 #2467",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/2467",
-      "date": "2026-12-02",
+      "text": "앱 안에 여러 기능이 함께 들어있어 다소 복잡하게 느껴질 수 있습니다.",
+      "source": "GitHub 이슈 #1157",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/1157",
+      "date": "2026-11-13",
+      "old": false
+     },
+     {
+      "text": "작업 영역뿐만 아니라 다른 기능에서도 서드파티 API를 쓸 수 있으면 좋겠다는 의견이 있습니다.",
+      "source": "GitHub 이슈 #1191",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/1191",
+      "date": "2026-11-14",
       "old": false
      }
     ],
     "complaints": [
      {
-      "text": "일부 기기에서 런타임 환경 압축 해제 오류나 대화 자동歸檔 문제가 발생합니다.",
+      "text": "재시작 후 이전 대화가 자동 아카이브되면서 새로운 대화가 시작되는 현상이 있습니다.",
       "source": "GitHub 이슈 #2108",
       "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/2108",
       "date": "2026-11-27",
       "old": false
      },
      {
-      "text": "원격 연결 시 새로운 세션에서 모드를 선택할 수 없는 아쉬움이 있습니다.",
-      "source": "GitHub 이슈 #229",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/229",
-      "date": "2026-11-01",
+      "text": "화면 좌표를 터치하는 조작 시 항상 확인 창이 떠서 불편할 수 있습니다.",
+      "source": "GitHub 이슈 #1043",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/1043",
+      "date": "2026-11-11",
       "old": false
      }
     ],
     "cautions": [
      {
-      "text": "이전에 서명이 다른 테스트 버전을 설치했던 경우 기존 버전을 먼저 삭제해야 합니다.",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go#readme"
+      "text": "일부 기기나 버전에서는 APK 설치 시 서명 관련 오류가 발생할 수 있습니다.",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/220"
      },
      {
-      "text": "서로 다른 서명이나 패키지 문제로 일부 기기에서는 설치 시 수동 서명이 필요할 수 있습니다.",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/220"
+      "text": "환경 압축 해제 과정에서 손상 오류가 발생해 실행에 실패할 수 있습니다.",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/218"
+     },
+     {
+      "text": "파일을 공유한 뒤 앱으로 다시 돌아오지 못하는 문제가 생길 수 있습니다.",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/issues/217"
      }
     ],
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
-   "themes": [],
-   "cardTag": "v1.8.2",
-   "score": 8.2368,
+   "themes": [
+    "phone-tools"
+   ],
+   "cardTag": "v2.0.0",
+   "score": 8.2562,
    "safety": {
     "vt": {
      "malicious": 0,
      "suspicious": 0,
-     "engines": 59,
-     "checkedAt": "2026-12-14",
-     "asset": "dsh-go-1.9.2-arm64.apk",
-     "sha256": "8ae08eb04a4d39df133f5fc3d1e23d61d44cd71fbdd2558791e842e4ae8c73a4"
+     "engines": 56,
+     "checkedAt": "2026-12-16",
+     "asset": "dsh-go-2.0.0-arm64.apk",
+     "sha256": "38833f7310f538d1f66153f068a3588721a00c4072f8b698a1729b462913ca2a"
     },
     "attested": false,
     "attestedChecked": true,
     "trackers": [],
     "antiFeatures": [],
     "analyzedTag": null,
-    "failedTag": "v1.9.2",
-    "failedAt": "2026-12-14"
+    "failedTag": "v2.0.0",
+    "failedAt": "2026-12-16"
    }
   },
   {
@@ -425,7 +440,7 @@
    "name": "spotube",
    "owner": "team-spotube",
    "avatarUrl": "https://avatars.githubusercontent.com/u/263316120?v=4",
-   "stars": 51369,
+   "stars": 51382,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -517,7 +532,7 @@
     "downloaders"
    ],
    "cardTag": "v6.2.0",
-   "score": 8.1724,
+   "score": 8.167,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -541,7 +556,7 @@
    "name": "Kazumi",
    "owner": "Predidit",
    "avatarUrl": "https://avatars.githubusercontent.com/u/34627277?v=4",
-   "stars": 46175,
+   "stars": 46251,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -640,7 +655,7 @@
     "ad-free-media"
    ],
    "cardTag": "2.5.0",
-   "score": 8.1535,
+   "score": 8.1487,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -664,7 +679,7 @@
    "name": "SmartTube",
    "owner": "yuliskov",
    "avatarUrl": "https://avatars.githubusercontent.com/u/5897464?v=4",
-   "stars": 37234,
+   "stars": 37256,
    "license": "MIT",
    "topics": [
     "android",
@@ -752,7 +767,7 @@
     "ad-free-media"
    ],
    "cardTag": "32.97s",
-   "score": 8.0655,
+   "score": 8.0602,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -782,7 +797,7 @@
    "name": "gkd",
    "owner": "gkd-kit",
    "avatarUrl": "https://avatars.githubusercontent.com/u/138121201?v=4",
-   "stars": 46423,
+   "stars": 46460,
    "license": "GPL-3.0",
    "topics": [
     "accessibility",
@@ -873,7 +888,7 @@
     "phone-tools"
    ],
    "cardTag": "v1.13.2",
-   "score": 7.9914,
+   "score": 7.9863,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -893,11 +908,127 @@
    }
   },
   {
+   "repo": "ente/ente",
+   "name": "ente",
+   "owner": "ente",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/64603161?v=4",
+   "stars": 31102,
+   "license": "AGPL-3.0",
+   "topics": [
+    "2fa",
+    "android",
+    "authy",
+    "e2ee",
+    "encryption",
+    "end-to-end-encryption",
+    "flutter",
+    "golang",
+    "google-photos",
+    "google-photos-alternative",
+    "ios",
+    "opensource",
+    "photos",
+    "privacy",
+    "privacy-tools",
+    "typescript",
+    "zero-knowledge"
+   ],
+   "latestTag": "photos-v1.3.72",
+   "latestDate": "2026-12-14",
+   "apkCount": 1,
+   "description": "💚 End-to-end encrypted cloud for everything.",
+   "summaryKo": "안전하게 사진과 인증 정보를 보관하는 암호화 오픈소스 서비스",
+   "notesKo": {
+    "tag": "photos-v1.3.72",
+    "lines": [
+     "지도 디자인을 개편하고 안드로이드와 iOS에서 동영상 PiP를 추가했습니다.",
+     "공유 및 기타 흐름에 양자 후암호화를 추가했습니다.",
+     "안드로이드 11 이상에서 장치 공간 확보 기능을 훨씬 더 빠르게 만들었습니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/ente/ente/HEAD/.github/assets/photos.png",
+    "https://raw.githubusercontent.com/ente/ente/HEAD/.github/assets/auth.png",
+    "https://raw.githubusercontent.com/ente/ente/HEAD/.github/assets/locker.png",
+    "https://raw.githubusercontent.com/ente/ente/HEAD/.github/assets/ente-rocketship.png"
+   ],
+   "card": {
+    "oneLiner": "안전하게 사진과 인증 정보를 보관하는 암호화 오픈소스 서비스",
+    "forWhom": "클라우드 저장소와 2단계 인증을 안전하게 쓰고 싶은 분",
+    "features": [
+     "종단간 암호화가 적용된 사진 보관 및 백업",
+     "2단계 인증 코드를 관리하는 인증 앱",
+     "중요 문서와 자격 증명을 보호하는 보관함"
+    ],
+    "howToStart": [
+     "앱스토어나 F-Droid에서 앱을 내려받습니다.",
+     "이메일로 가입하고 비밀번호를 설정합니다.",
+     "사진 백업이나 2단계 인증 코드를 등록하여 사용합니다."
+    ],
+    "praise": [
+     {
+      "text": "데스크톱 앱 지원이 중단된 서비스의 대안으로 잘 쓰고 있습니다.",
+      "source": "Hacker News 댓글",
+      "url": "https://news.ycombinator.com/item?id=48956915",
+      "date": "2026-07-18",
+      "old": false
+     },
+     {
+      "text": "구글이나 애플을 대체할 수 있는 독립적인 클라우드 사진 서비스입니다.",
+      "source": "Hacker News 댓글",
+      "url": "https://news.ycombinator.com/item?id=48952520",
+      "date": "2026-07-17",
+      "old": false
+     }
+    ],
+    "complaints": [],
+    "cautions": [
+     {
+      "text": "일부 플랫폼이나 F-Droid 버전에서 실행 문제나 트레이 아이콘 누락이 보고되었습니다.",
+      "url": "https://github.com/ente/ente/issues/4608"
+     },
+     {
+      "text": "F-Droid 버전에서 간혹 앱이 멈추는 현상이 있을 수 있습니다.",
+      "url": "https://github.com/ente/ente/issues/10028"
+     },
+     {
+      "text": "일부 기기나 데스크톱 환경에서는 모바일 전용 기능이 바로 작동하지 않을 수 있습니다.",
+      "url": "https://github.com/ente/ente/issues/2769"
+     }
+    ],
+    "asOf": "2026-12-16",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [
+    "privacy",
+    "security-auth"
+   ],
+   "cardTag": "photos-v1.3.72",
+   "score": 7.9818,
+   "safety": {
+    "vt": {
+     "malicious": 0,
+     "suspicious": 0,
+     "engines": 61,
+     "checkedAt": "2026-12-15",
+     "asset": "ente-photos-v1.3.72.apk",
+     "sha256": "cbf51cac788bb313249029ee9ed4bd282673cc2013c5dc83d94235ba57436696"
+    },
+    "attested": true,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": null,
+    "failedTag": "photos-v1.3.72",
+    "failedAt": "2026-12-15"
+   }
+  },
+  {
    "repo": "getpaseo/paseo",
    "name": "paseo",
    "owner": "getpaseo",
    "avatarUrl": "https://avatars.githubusercontent.com/u/259503569?v=4",
-   "stars": 28125,
+   "stars": 28193,
    "license": "NOASSERTION",
    "topics": [
     "ade",
@@ -916,17 +1047,16 @@
     "pi",
     "windows"
    ],
-   "latestTag": "v0.21.4",
+   "latestTag": "v0.21.5",
    "latestDate": "2026-12-15",
    "apkCount": 1,
    "description": "Orchestrate multiple coding agents from desktop and mobile",
-   "summaryKo": "여러 인공지능 코딩 도구를 한 곳에서 관리하는 오픈소스 환경",
+   "summaryKo": "여러 인공지능 코딩 도구를 한 곳에서 쓰는 열린 환경",
    "notesKo": {
-    "tag": "v0.21.4",
+    "tag": "v0.21.5",
     "lines": [
-     "일정 파일 처리 및 MCP 세션 시작 방식을 개선했습니다.",
-     "플러그인 뷰의 모델 선택기와 업데이트 검사 문제를 수정했습니다.",
-     "안드로이드 및 iOS에서 설정 요약 텍스트가 잘리는 현상을 수정했습니다."
+     "에이전트 질문 카드 스크롤 및 메시지 분할 오류를 수정했습니다.",
+     "오래된 버전의 클로드 코드 세션 시작 문제를 해결했습니다."
     ]
    },
    "screenshots": [
@@ -937,28 +1067,28 @@
     "https://raw.githubusercontent.com/getpaseo/paseo/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
    ],
    "card": {
-    "oneLiner": "여러 인공지능 코딩 도구를 한 곳에서 관리하는 오픈소스 환경",
-    "forWhom": "여러 기기에서 인공지능 코딩 에이전트를 함께 쓰는 개발자",
+    "oneLiner": "여러 인공지능 코딩 도구를 한 곳에서 쓰는 열린 환경",
+    "forWhom": "여러 기기와 인공지능 에이전트로 코딩하는 개발자",
     "features": [
-     "다양한 인공지능 도구를 하나의 화면에서 지원",
-     "데스크톱, 모바일, 웹, 명령줄 환경 제공",
+     "Claude Code, Codex 등 여러 도구를 같은 화면에서 실행",
+     "PC, 모바일, 웹, 터미널을 아우르는 여러 기기 지원",
      "개인정보 추적과 강제 로그인이 없는 구조"
     ],
     "howToStart": [
-     "컴퓨터에 에이전트 도구를 설치하고 인증을 마칩니다.",
-     "데스크톱 앱을 내려받아 실행하면 배경 프로그램이 자동으로 켜집니다.",
-     "모바일 기기에서 설정 메뉴를 통해 기기를 연결합니다."
+     "데스크톱 앱을 내려받아 설치하거나 서버에서 명령어로 데몬을 실행합니다.",
+     "사용할 에이전트 도구를 설치하고 계정을 연결합니다.",
+     "설정 메뉴에서 기기를 서로 연결해 모바일과 PC에서 함께 씁니다."
     ],
     "praise": [
      {
-      "text": "시간과 에너지를 아껴주는 훌륭한 도구입니다.",
+      "text": "시간과 에너지를 아껴 주는 정말 좋은 프로그램입니다.",
       "source": "Hacker News 댓글",
       "url": "https://news.ycombinator.com/item?id=48456273",
       "date": "2026-06-09",
       "old": false
      },
      {
-      "text": "사양 낮은 기기에서도 모바일 앱이 잘 작동합니다.",
+      "text": "오래된 기기에서도 모바일 앱이 가볍고 잘 작동합니다.",
       "source": "Hacker News 댓글",
       "url": "https://news.ycombinator.com/item?id=48396843",
       "date": "2026-06-04",
@@ -966,29 +1096,31 @@
      }
     ],
     "complaints": [],
-    "cautions": [],
-    "asOf": "2026-12-15",
+    "cautions": [
+     {
+      "text": "안드로이드 앱 터미널에서 글자 간격이 넓어 보일 수 있습니다.",
+      "url": "https://github.com/getpaseo/paseo/issues/13558"
+     },
+     {
+      "text": "안드로이드에서 플러그인 동작 시 마지막 값만 참조되는 문제가 있습니다.",
+      "url": "https://github.com/getpaseo/paseo/issues/13536"
+     }
+    ],
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
    "themes": [],
-   "cardTag": "v0.21.4",
-   "score": 7.9491,
+   "cardTag": "v0.21.5",
+   "score": 7.9447,
    "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 65,
-     "checkedAt": "2026-12-15",
-     "asset": "paseo-v0.21.4-android.apk",
-     "sha256": "0f4f7e1501c615d8cd16833449167900e63979357c0f5aa0ef2c721cfe262266"
-    },
+    "vt": null,
     "attested": true,
     "attestedChecked": true,
     "trackers": [],
     "antiFeatures": [],
     "analyzedTag": null,
-    "failedTag": "v0.21.4",
-    "failedAt": "2026-12-15"
+    "failedTag": "v0.21.5",
+    "failedAt": "2026-12-16"
    }
   },
   {
@@ -996,7 +1128,7 @@
    "name": "NewPipe",
    "owner": "TeamNewPipe",
    "avatarUrl": "https://avatars.githubusercontent.com/u/22159318?v=4",
-   "stars": 41429,
+   "stars": 41458,
    "license": "GPL-3.0",
    "topics": [
     "4k",
@@ -1093,7 +1225,7 @@
     "privacy"
    ],
    "cardTag": "v0.29.3",
-   "score": 7.9255,
+   "score": 7.9204,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -1122,7 +1254,7 @@
    "name": "gopeed",
    "owner": "GopeedLab",
    "avatarUrl": "https://avatars.githubusercontent.com/u/125134399?v=4",
-   "stars": 29971,
+   "stars": 30014,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -1212,7 +1344,7 @@
     "downloaders"
    ],
    "cardTag": "v2.0.0",
-   "score": 7.8671,
+   "score": 7.8623,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -1236,7 +1368,7 @@
    "name": "super-productivity",
    "owner": "super-productivity",
    "avatarUrl": "https://avatars.githubusercontent.com/u/215719836?v=4",
-   "stars": 24643,
+   "stars": 24667,
    "license": "MIT",
    "topics": [
     "android",
@@ -1332,7 +1464,7 @@
     "notes-tasks"
    ],
    "cardTag": "v20.3.2",
-   "score": 7.8424,
+   "score": 7.8373,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -1354,11 +1486,114 @@
    }
   },
   {
+   "repo": "CarGuo/GSYVideoPlayer",
+   "name": "GSYVideoPlayer",
+   "owner": "CarGuo",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/10770362?v=4",
+   "stars": 21532,
+   "license": "Apache-2.0",
+   "topics": [
+    "16k",
+    "android",
+    "exoplayer",
+    "ffmpeg",
+    "gsy",
+    "ijkplayer",
+    "player",
+    "ssl",
+    "video",
+    "videocache"
+   ],
+   "latestTag": "v15.0.0",
+   "latestDate": "2026-12-16",
+   "apkCount": 1,
+   "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-",
+   "summaryKo": "안드로이드 앱 개발을 위한 다기능 동영상 플레이어 라이브러리",
+   "notesKo": {
+    "tag": "v15.0.0",
+    "lines": [
+     "IJK 플레이어가 FFmpeg 6.1.7 및 OpenSSL 3.5.10으로 업그레이드되었습니다.",
+     "오디오 트랙 재개 시 무음 문제 및 AAC 타임스탬프 오류를 수정했습니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/StructureChart2.jpg",
+    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/StructureChart3.jpg",
+    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p1.png",
+    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
+   ],
+   "card": {
+    "oneLiner": "안드로이드 앱 개발을 위한 다기능 동영상 플레이어 라이브러리",
+    "forWhom": "동영상 재생 기능을 구현하려는 안드로이드 개발자",
+    "features": [
+     "IJKPlayer와 ExoPlayer 등 여러 플레이어 엔진 지원",
+     "캐시 재생 및 다양한 영상 주소와 형식 지원",
+     "화면 회전, 비율 조절, 자막 및 배속 재생 기능"
+    ],
+    "howToStart": [
+     "프로젝트에 GSYVideoPlayer 라이브러리 의존성을 추가합니다.",
+     "레이아웃 파일에 플레이어 뷰를 넣고 코드를 작성합니다."
+    ],
+    "praise": [
+     {
+      "text": "안드로이드 TV에서 여러 개의 플레이어를 동시에 띄워 활용할 수 있습니다.",
+      "source": "GitHub 이슈 #1757",
+      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757",
+      "date": "2019-01-13",
+      "old": true
+     }
+    ],
+    "complaints": [
+     {
+      "text": "일부 기기나 사양이 낮을 때 메모리 부족으로 멈춤 현상이 발생할 수 있습니다.",
+      "source": "GitHub 이슈 #1757",
+      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757",
+      "date": "2019-01-13",
+      "old": true
+     },
+     {
+      "text": "특정 영상 주소나 코덱 문제로 재생이 되지 않고 로딩 상태만 지속될 수 있습니다.",
+      "source": "GitHub 이슈 #1757",
+      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757",
+      "date": "2019-01-13",
+      "old": true
+     }
+    ],
+    "cautions": [
+     {
+      "text": "메모리가 부족한 기기에서는 앱이 종료될 수 있으니 주의하세요.",
+      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757"
+     },
+     {
+      "text": "영상 주소가 올바르지 않으면 재생 오류가 발생할 수 있습니다.",
+      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757"
+     }
+    ],
+    "asOf": "2026-12-16",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [],
+   "cardTag": "v15.0.0",
+   "score": 7.8331,
+   "safety": {
+    "vt": null,
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [
+     "구글 서비스 필요"
+    ],
+    "analyzedTag": "v15.0.0",
+    "packageName": "com.example.gsyvideoplayer",
+    "certSha256": "d1be282ffb6255b432f9597cb5eedf249b9ad6ac7b569ae68d4abc74359a083d"
+   }
+  },
+  {
    "repo": "google/filament",
    "name": "filament",
    "owner": "google",
    "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-   "stars": 20884,
+   "stars": 20890,
    "license": "Apache-2.0",
    "topics": [
     "3d-graphics",
@@ -1423,7 +1658,7 @@
    },
    "themes": [],
    "cardTag": "v1.82.0",
-   "score": 7.8144,
+   "score": 7.809,
    "safety": {
     "vt": null,
     "attested": false,
@@ -1440,7 +1675,7 @@
    "name": "phonebox",
    "owner": "ersinkoc",
    "avatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4",
-   "stars": 16702,
+   "stars": 17034,
    "license": "MIT",
    "topics": [
     "android",
@@ -1461,17 +1696,16 @@
     "widgets",
     "windows"
    ],
-   "latestTag": "v0.11.4",
-   "latestDate": "2026-12-15",
+   "latestTag": "v0.11.6",
+   "latestDate": "2026-12-16",
    "apkCount": 1,
    "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "summaryKo": "안드로이드 폰을 PC 데스크 패널로 쓰는 앱",
+   "summaryKo": "안드로이드 공폰을 PC 제어판과 모니터로 바꿔 주는 앱",
    "notesKo": {
-    "tag": "v0.11.4",
+    "tag": "v0.11.6",
     "lines": [
-     "마우스 휠로 페이지를 넘기는 기능을 추가했습니다.",
-     "에이전트 중지가 충돌로 보고되던 문제를 수정했습니다.",
-     "볼륨 표시 옵션 및 미디어 플레이어 위치 바를 개선했습니다."
+     "제어판에 오디오 장치 선택 위젯이 추가되었습니다.",
+     "안드로이드에서 Wi-Fi 연결 대기 모드 옵션이 추가되었습니다."
     ]
    },
    "screenshots": [
@@ -1481,68 +1715,80 @@
     "https://raw.githubusercontent.com/ersinkoc/phonebox/HEAD/docs/screenshots/settings-editor.png"
    ],
    "card": {
-    "oneLiner": "안드로이드 폰을 PC 데스크 패널로 쓰는 앱",
-    "forWhom": "남는 안드로이드 폰을 컴퓨터 보조 화면으로 쓰고 싶은 사람",
+    "oneLiner": "안드로이드 공폰을 PC 제어판과 모니터로 바꿔 주는 앱",
+    "forWhom": "안드로이드 폰을 PC 모니터나 제어판으로 활용하고 싶은 사용자",
     "features": [
-     "PC 상태 모니터링",
-     "AI 코딩 세션 및 할당량 확인",
-     "터치 및 미디어 제어"
+     "CPU, RAM 등 PC 상태와 AI 코딩 세션 모니터링",
+     "터치로 앱 실행, 미디어 및 시스템 제어",
+     "웹 브라우저 시각적 편집기로 164개 위젯 배치"
     ],
     "howToStart": [
-     "컴퓨터에 데스크톱 에이전트를 설치합니다.",
-     "안드로이드 폰에 앱을 설치하고 연결합니다.",
-     "브라우저 기반 편집기에서 패널을 꾸밉니다."
+     "PC에 데스크톱 에이전트를 설치합니다.",
+     "안드로이드 폰에 USB 디버깅을 켜고 연결하거나 Wi-Fi로 연결합니다.",
+     "브라우저 설정 페이지에서 화면 레이아웃과 위젯을 꾸밉니다."
     ],
     "praise": [
      {
-      "text": "위젯 시스템과 레이아웃 편집기, 자동화 규칙이 매우 유용합니다.",
+      "text": "위젯 시스템과 USB/Wi-Fi 연결, 레이아웃 편집기 기능이 훌륭합니다.",
       "source": "GitHub 이슈 #95",
       "url": "https://github.com/ersinkoc/phonebox/issues/95",
       "date": "2026-11-15",
+      "old": false
+     },
+     {
+      "text": "아이폰 사용자도 프락시 브릿지를 통해 활용할 수 있습니다.",
+      "source": "GitHub 이슈 #734",
+      "url": "https://github.com/ersinkoc/phonebox/issues/734",
+      "date": "2026-11-27",
       "old": false
      }
     ],
     "complaints": [
      {
-      "text": "최신 버전 설치 후 세로 모드가 작동하지 않고 가로로만 열립니다.",
-      "source": "GitHub 이슈 #1682",
-      "url": "https://github.com/ersinkoc/phonebox/issues/1682",
-      "date": "2026-12-13",
+      "text": "메모장이 설치되지 않은 윈도우 환경에서는 로그 열기 등의 기능이 작동하지 않습니다.",
+      "source": "GitHub 이슈 #1783",
+      "url": "https://github.com/ersinkoc/phonebox/issues/1783",
+      "date": "2026-12-15",
+      "old": false
+     },
+     {
+      "text": "일부 구형 안드로이드 버전에서 앱 실행 시 충돌이 발생합니다.",
+      "source": "GitHub 이슈 #8",
+      "url": "https://github.com/ersinkoc/phonebox/issues/8",
+      "date": "2026-11-10",
       "old": false
      }
     ],
     "cautions": [
      {
-      "text": "윈도우에서 스마트 앱 컨트롤이나 백신이 실행파일을 차단할 수 있습니다.",
+      "text": "윈도우에서 서명되지 않은 실행 파일로 인해 백신이나 스마트 앱 제어에 의해 차단될 수 있습니다.",
       "url": "https://github.com/ersinkoc/phonebox/issues/56"
      },
      {
-      "text": "안드로이드 구버전에서 실행 시 충돌이 발생할 수 있습니다.",
-      "url": "https://github.com/ersinkoc/phonebox/issues/8"
+      "text": "디스코드 RPC 타임아웃 발생 시 에이전트가 중단될 수 있습니다.",
+      "url": "https://github.com/ersinkoc/phonebox/issues/1719"
      }
     ],
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
-   "themes": [
-    "phone-tools"
-   ],
-   "cardTag": "v0.11.4",
-   "score": 7.7228,
+   "themes": [],
+   "cardTag": "v0.11.6",
+   "score": 7.7313,
    "safety": {
     "vt": {
      "malicious": 0,
      "suspicious": 0,
-     "engines": 65,
-     "checkedAt": "2026-12-15",
-     "asset": "PhoneBox-0.11.4.apk",
-     "sha256": "16c88208430a1a9b9ee223a6f04aeb48461cc089c495e760c86005679aae5636"
+     "engines": 66,
+     "checkedAt": "2026-12-16",
+     "asset": "PhoneBox-0.11.6.apk",
+     "sha256": "ec06d7f395c13193d079a3900a2c54e3fc174db7da01258ae4150c69df18d434"
     },
     "attested": true,
     "attestedChecked": true,
     "trackers": [],
     "antiFeatures": [],
-    "analyzedTag": "v0.11.4",
+    "analyzedTag": "v0.11.6",
     "packageName": "net.oxog.phonebox.deskpanel",
     "certSha256": "756909a22c89e82e5e7c8cd7bb0cdc32b4d797e5c54e9c7316b15d5bb86b73c1"
    }
@@ -1552,7 +1798,7 @@
    "name": "PiliPlus",
    "owner": "bggRGjQaUbCoE",
    "avatarUrl": "https://avatars.githubusercontent.com/u/114972867?v=4",
-   "stars": 22195,
+   "stars": 22222,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -1636,7 +1882,7 @@
     "ad-free-media"
    ],
    "cardTag": "2.2.1",
-   "score": 7.6764,
+   "score": 7.6715,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -1660,7 +1906,7 @@
    "name": "librepods",
    "owner": "librepods-org",
    "avatarUrl": "https://avatars.githubusercontent.com/u/296429189?v=4",
-   "stars": 31277,
+   "stars": 31289,
    "license": "GPL-3.0",
    "topics": [
     "accessiblity",
@@ -1751,7 +1997,7 @@
    },
    "themes": [],
    "cardTag": "v1.0.4",
-   "score": 7.6665,
+   "score": 7.6612,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -1773,102 +2019,11 @@
    }
   },
   {
-   "repo": "thunderbird/thunderbird-android",
-   "name": "thunderbird-android",
-   "owner": "thunderbird",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/15187237?v=4",
-   "stars": 14390,
-   "license": "Apache-2.0",
-   "topics": [
-    "android",
-    "communication",
-    "email",
-    "mozilla"
-   ],
-   "latestTag": "K9MAIL_26_1",
-   "latestDate": "2026-12-14",
-   "apkCount": 1,
-   "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
-   "summaryKo": "안드로이드용 공개 소스 이메일 앱",
-   "notesKo": {
-    "tag": "K9MAIL_26_1",
-    "lines": [
-     "K-9 메일 지원과 함께 연말 기부 호소가 표시됩니다.",
-     "민감한 로깅이 꺼져 있어도 디버그 로그에 자격 증명이 포함될 수 있던 문제를 수정했습니다.",
-     "계정 설정 및 이메일 열기 중 발생하는 앱 충돌을 수정했습니다."
-    ]
-   },
-   "screenshots": [
-    "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/docs/assets/get-it-on-play.png",
-    "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/docs/assets/get-it-on-fdroid.png",
-    "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/docs/assets/get-it-on-obtainium.png"
-   ],
-   "card": {
-    "oneLiner": "안드로이드용 공개 소스 이메일 앱",
-    "forWhom": "여러 이메일 계정을 한 곳에서 관리하고 싶은 사람",
-    "features": [
-     "여러 이메일 계정 한 번에 관리",
-     "공개 소스 기술 기반",
-     "통합 받은편지함 제공"
-    ],
-    "howToStart": [
-     "구글 플레이나 에프드로이드에서 앱을 내려받습니다.",
-     "사용할 이메일 계정을 등록합니다."
-    ],
-    "praise": [
-     {
-      "text": "올해의 즐겨찾는 공개 소스 앱 중 하나로 꼽힙니다.",
-      "source": "Lemmy 댓글",
-      "url": "https://lemmy.ml/post/23980788",
-      "date": "2024-12-24",
-      "old": true
-     }
-    ],
-    "complaints": [
-     {
-      "text": "하위 폴더가 깔끔하게 접히는 목록으로 보이지 않고 길게 표시됩니다.",
-      "source": "Hacker News 댓글",
-      "url": "https://news.ycombinator.com/item?id=41996458",
-      "date": "2024-10-30",
-      "old": true
-     }
-    ],
-    "cautions": [
-     {
-      "text": "처음 설치 시 사용 데이터 수집 설정이 켜져 있을 수 있습니다.",
-      "url": "https://github.com/thunderbird/thunderbird-android/issues/8199"
-     }
-    ],
-    "asOf": "2026-12-15",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [],
-   "cardTag": "K9MAIL_26_1",
-   "score": 7.6526,
-   "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 66,
-     "checkedAt": "2026-12-15",
-     "asset": "k9mail-26.1.apk",
-     "sha256": "34560ccb60798c071df1624eafddd0432f4178e2651d73496530f5863a30943b"
-    },
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "K9MAIL_26_1",
-    "packageName": "com.fsck.k9",
-    "certSha256": "55c8a523b97335f5bf60dfe8a9f3e1dde744516d9357e80a925b7b22e4f55524"
-   }
-  },
-  {
    "repo": "maxrave-dev/SimpMusic",
    "name": "SimpMusic",
    "owner": "maxrave-dev",
    "avatarUrl": "https://avatars.githubusercontent.com/u/113747128?v=4",
-   "stars": 14751,
+   "stars": 14783,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -1972,7 +2127,7 @@
     "ad-free-media"
    ],
    "cardTag": "v2.8.0",
-   "score": 7.6524,
+   "score": 7.6479,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -1992,11 +2147,102 @@
    }
   },
   {
+   "repo": "thunderbird/thunderbird-android",
+   "name": "thunderbird-android",
+   "owner": "thunderbird",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/15187237?v=4",
+   "stars": 14401,
+   "license": "Apache-2.0",
+   "topics": [
+    "android",
+    "communication",
+    "email",
+    "mozilla"
+   ],
+   "latestTag": "K9MAIL_26_1",
+   "latestDate": "2026-12-14",
+   "apkCount": 1,
+   "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
+   "summaryKo": "안드로이드용 공개 소스 이메일 앱",
+   "notesKo": {
+    "tag": "K9MAIL_26_1",
+    "lines": [
+     "K-9 메일 지원과 함께 연말 기부 호소가 표시됩니다.",
+     "민감한 로깅이 꺼져 있어도 디버그 로그에 자격 증명이 포함될 수 있던 문제를 수정했습니다.",
+     "계정 설정 및 이메일 열기 중 발생하는 앱 충돌을 수정했습니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/docs/assets/get-it-on-play.png",
+    "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/docs/assets/get-it-on-fdroid.png",
+    "https://raw.githubusercontent.com/thunderbird/thunderbird-android/HEAD/docs/assets/get-it-on-obtainium.png"
+   ],
+   "card": {
+    "oneLiner": "안드로이드용 공개 소스 이메일 앱",
+    "forWhom": "여러 이메일 계정을 한 곳에서 관리하고 싶은 사람",
+    "features": [
+     "여러 이메일 계정 한 번에 관리",
+     "공개 소스 기술 기반",
+     "통합 받은편지함 제공"
+    ],
+    "howToStart": [
+     "구글 플레이나 에프드로이드에서 앱을 내려받습니다.",
+     "사용할 이메일 계정을 등록합니다."
+    ],
+    "praise": [
+     {
+      "text": "올해의 즐겨찾는 공개 소스 앱 중 하나로 꼽힙니다.",
+      "source": "Lemmy 댓글",
+      "url": "https://lemmy.ml/post/23980788",
+      "date": "2024-12-24",
+      "old": true
+     }
+    ],
+    "complaints": [
+     {
+      "text": "하위 폴더가 깔끔하게 접히는 목록으로 보이지 않고 길게 표시됩니다.",
+      "source": "Hacker News 댓글",
+      "url": "https://news.ycombinator.com/item?id=41996458",
+      "date": "2024-10-30",
+      "old": true
+     }
+    ],
+    "cautions": [
+     {
+      "text": "처음 설치 시 사용 데이터 수집 설정이 켜져 있을 수 있습니다.",
+      "url": "https://github.com/thunderbird/thunderbird-android/issues/8199"
+     }
+    ],
+    "asOf": "2026-12-15",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [],
+   "cardTag": "K9MAIL_26_1",
+   "score": 7.6475,
+   "safety": {
+    "vt": {
+     "malicious": 0,
+     "suspicious": 0,
+     "engines": 66,
+     "checkedAt": "2026-12-15",
+     "asset": "k9mail-26.1.apk",
+     "sha256": "34560ccb60798c071df1624eafddd0432f4178e2651d73496530f5863a30943b"
+    },
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": "K9MAIL_26_1",
+    "packageName": "com.fsck.k9",
+    "certSha256": "55c8a523b97335f5bf60dfe8a9f3e1dde744516d9357e80a925b7b22e4f55524"
+   }
+  },
+  {
    "repo": "Minireel/HGhub",
    "name": "HGhub",
    "owner": "Minireel",
    "avatarUrl": "https://avatars.githubusercontent.com/u/328980256?v=4",
-   "stars": 14238,
+   "stars": 14261,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -2010,7 +2256,7 @@
    "latestDate": "2026-12-14",
    "apkCount": 3,
    "description": "Plug-in media player",
-   "summaryKo": "자바스크립트插件을 연결해 다양한 영상을 보는 범용 플레이어",
+   "summaryKo": "자바스크립트 플러그인으로 다양한 영상과 컨텐츠를 모아 보는 플레이어입니다.",
    "notesKo": {
     "tag": "v0.0.11",
     "lines": [
@@ -2021,65 +2267,72 @@
    },
    "screenshots": [],
    "card": {
-    "oneLiner": "자바스크립트插件을 연결해 다양한 영상을 보는 범용 플레이어",
-    "forWhom": "직접 플러그인을 불러와 영상을 모아보고 싶은 안드로이드 사용자",
+    "oneLiner": "자바스크립트 플러그인으로 다양한 영상과 컨텐츠를 모아 보는 플레이어입니다.",
+    "forWhom": "안드로이드 기기에서 여러 출처의 영상을 하나의 화면으로 관리하고 싶은 분",
     "features": [
-     "자바스크립트 插件으로 영상 소스 연결",
-     "추천, 분류 검색 및 로컬 검색 기록 유지",
-     "즐겨찾기, 시청 기록 및 이어보기 관리"
+     "자바스크립트 플러그인을 가져와 다양한 내용 소스 연결",
+     "내 기기에서 즐겨찾기, 시청 기록, 이어보기 관리",
+     "손쉽고 깔끔하게 영상과 정보를 모아 보는 재생 화면"
     ],
     "howToStart": [
-     "안드로이드 앱에서 '내 정보'를 통해 플러그인 센터를 엽니다.",
-     "플러그인 파일 선택, 코드 붙여넣기 또는 웹 주소를 입력해 설치합니다.",
-     "홈 화면이나 검색에서 콘텐츠를 찾아 재생을 시작합니다."
+     "앱 내 플러그인 센터나 설정에서 꽂아 쓸 플러그인 파일을 넣거나 주소를 입력합니다.",
+     "플러그인을 확인하고 사용 상태로 켭니다.",
+     "홈 화면이나 검색을 통해 영상을 골라 재생을 시작합니다."
     ],
     "praise": [
      {
-      "text": "플러그인 순서 변경 기능이 있으면 좋겠다는 의견이 있습니다.",
-      "source": "GitHub 이슈 #77",
-      "url": "https://github.com/Minireel/HGhub/issues/77",
-      "date": "2026-11-22",
+      "text": "서버 요청 실패나 플러그인 가져오기 관련 문제가 일부 보고되었습니다.",
+      "source": "GitHub 이슈 #99",
+      "url": "https://github.com/Minireel/HGhub/issues/99",
+      "date": "2026-12-02",
+      "old": false
+     },
+     {
+      "text": "플러그인이 없으면 아무것도 볼 수 없다는 의견이 있습니다.",
+      "source": "GitHub 이슈 #67",
+      "url": "https://github.com/Minireel/HGhub/issues/67",
+      "date": "2026-11-15",
       "old": false
      }
     ],
     "complaints": [
      {
-      "text": "플러그인이 없으면 아무것도 볼 수 없다는 불편이 있습니다.",
-      "source": "GitHub 이슈 #67",
-      "url": "https://github.com/Minireel/HGhub/issues/67",
-      "date": "2026-11-15",
+      "text": "일부 환경에서 영상이 로드되지 않거나 재생 주소가 비어 있는 현상이 나타납니다.",
+      "source": "GitHub 이슈 #45",
+      "url": "https://github.com/Minireel/HGhub/issues/45",
+      "date": "2026-11-10",
       "old": false
      },
      {
-      "text": "영상이 로드되지 않거나 재생이 안 된다는 문제가 보고되었습니다.",
-      "source": "GitHub 이슈 #31",
-      "url": "https://github.com/Minireel/HGhub/issues/31",
+      "text": "안드로이드에서 m3u8 주소를 불러오지 못하거나 무한 로딩이 걸리는 문제가 있습니다.",
+      "source": "GitHub 이슈 #33",
+      "url": "https://github.com/Minireel/HGhub/issues/33",
       "date": "2026-11-09",
       "old": false
      }
     ],
     "cautions": [
      {
-      "text": "앱 자체에 기본 콘텐츠나 공식 소스가 포함되어 있지 않습니다.",
+      "text": "앱 자체에는 기본 컨텐츠나 공식 소스가 들어 있지 않아 사용자가 직접 플러그인을 구해야 합니다.",
       "url": "https://github.com/Minireel/HGhub#readme"
      },
      {
-      "text": "상업적 용도나 광고 변현 등이 엄격히 금지되어 있습니다.",
-      "url": "https://github.com/Minireel/HGhub#readme"
-     },
-     {
-      "text": "유사 도메인이나 허위 사칭 사이트에 주의해야 합니다.",
+      "text": "외부의 허위 사칭 사이트나 피싱 링크를 주의해야 합니다.",
       "url": "https://github.com/Minireel/HGhub/issues/65"
+     },
+     {
+      "text": "현재 초기 개발 단계이므로 기능이 불안정할 수 있습니다.",
+      "url": "https://github.com/Minireel/HGhub/releases/tag/v0.0.11"
      }
     ],
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
    "themes": [
     "ad-free-media"
    ],
-   "cardTag": "v0.0.10",
-   "score": 7.648,
+   "cardTag": "v0.0.11",
+   "score": 7.6432,
    "safety": {
     "vt": null,
     "attested": false,
@@ -2096,7 +2349,7 @@
    "name": "Metrolist",
    "owner": "MetrolistGroup",
    "avatarUrl": "https://avatars.githubusercontent.com/u/260068764?v=4",
-   "stars": 16243,
+   "stars": 16274,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -2186,7 +2439,7 @@
     "ad-free-media"
    ],
    "cardTag": "v14.1.0",
-   "score": 7.6449,
+   "score": 7.6403,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2215,7 +2468,7 @@
    "name": "organicmaps",
    "owner": "organicmaps",
    "avatarUrl": "https://avatars.githubusercontent.com/u/76659619?v=4",
-   "stars": 16339,
+   "stars": 16344,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -2309,7 +2562,7 @@
    },
    "themes": [],
    "cardTag": "2026.12.02-5-android",
-   "score": 7.642,
+   "score": 7.6367,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2335,7 +2588,7 @@
    "name": "Unciv",
    "owner": "yairm210",
    "avatarUrl": "https://avatars.githubusercontent.com/u/8366208?v=4",
-   "stars": 11735,
+   "stars": 11742,
    "license": "MPL-2.0",
    "topics": [
     "4x",
@@ -2406,7 +2659,7 @@
    },
    "themes": [],
    "cardTag": "5.0.7",
-   "score": 7.5586,
+   "score": 7.5533,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2430,7 +2683,7 @@
    "name": "morphe-manager",
    "owner": "MorpheApp",
    "avatarUrl": "https://avatars.githubusercontent.com/u/246280111?v=4",
-   "stars": 11626,
+   "stars": 11650,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -2498,7 +2751,7 @@
     "privacy"
    ],
    "cardTag": "v2.11.0",
-   "score": 7.5435,
+   "score": 7.539,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2524,7 +2777,7 @@
    "name": "GmsCore",
    "owner": "microg",
    "avatarUrl": "https://avatars.githubusercontent.com/u/2758598?v=4",
-   "stars": 15761,
+   "stars": 15771,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -2622,7 +2875,7 @@
     "privacy"
    ],
    "cardTag": "v0.3.18.252432",
-   "score": 7.5168,
+   "score": 7.5116,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2648,7 +2901,7 @@
    "name": "android",
    "owner": "bitwarden",
    "avatarUrl": "https://avatars.githubusercontent.com/u/15990069?v=4",
-   "stars": 9797,
+   "stars": 9801,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -2729,7 +2982,7 @@
     "security-auth"
    ],
    "cardTag": "v2026.12.0-bwpm",
-   "score": 7.4692,
+   "score": 7.4639,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2753,7 +3006,7 @@
    "name": "dashbeam",
    "owner": "tonyantony300",
    "avatarUrl": "https://avatars.githubusercontent.com/u/54979586?v=4",
-   "stars": 10502,
+   "stars": 10507,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -2820,7 +3073,7 @@
    },
    "themes": [],
    "cardTag": "v0.7.3",
-   "score": 7.4501,
+   "score": 7.4448,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2840,11 +3093,119 @@
    }
   },
   {
+   "repo": "ComicSparks/pikapika",
+   "name": "pikapika",
+   "owner": "ComicSparks",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/226234085?v=4",
+   "stars": 8539,
+   "license": null,
+   "topics": [
+    "acg",
+    "android",
+    "bika",
+    "comic-books",
+    "cosplay",
+    "cross-platform",
+    "e-hentai",
+    "flutter",
+    "game",
+    "hentai",
+    "ios",
+    "picacg",
+    "picacomic",
+    "r-18",
+    "rust",
+    "rust-lang"
+   ],
+   "latestTag": "v1.8.31",
+   "latestDate": "2026-12-14",
+   "apkCount": 3,
+   "description": "bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.",
+   "summaryKo": "광고 없이 만화를 보고 게임을 받을 수 있는 멀티플랫폼 앱입니다.",
+   "screenshots": [
+    "https://raw.githubusercontent.com/ComicSparks/pikapika/HEAD/images/reader.png",
+    "https://raw.githubusercontent.com/ComicSparks/pikapika/HEAD/images/technologies.png"
+   ],
+   "card": {
+    "oneLiner": "광고 없이 만화를 보고 게임을 받을 수 있는 멀티플랫폼 앱입니다.",
+    "forWhom": "다양한 기기에서 광고 없이 만화를 감상하고 싶은 사용자",
+    "features": [
+     "광고 없는 만화 읽기 및 다운로드 지원",
+     "로그인, 즐겨찾기, 댓글 등 계정 기능",
+     "안드로이드 고주사율 화면 및 다크모드 지원"
+    ],
+    "howToStart": [
+     "깃허브 릴리스 페이지에서 최신 설치 파일을 내려받습니다.",
+     "기기에 앱을 설치하고 실행합니다.",
+     "필요한 경우 파일 관리 권한을 허용합니다."
+    ],
+    "praise": [
+     {
+      "text": "랭킹 페이지뿐만 아니라 상세 페이지에서도 슬라이드 기능이 있으면 좋겠습니다.",
+      "source": "GitHub 이슈 #150",
+      "url": "https://github.com/ComicSparks/pikapika/issues/150",
+      "date": "2022-07-12",
+      "old": true
+     },
+     {
+      "text": "만화 다운로드와 파일 내보내기/가져오기 기능을 이용할 수 있습니다.",
+      "source": "GitHub 이슈 #320",
+      "url": "https://github.com/ComicSparks/pikapika/issues/320",
+      "date": "2025-03-25",
+      "old": true
+     }
+    ],
+    "complaints": [
+     {
+      "text": "어떻게 설치하고 다운로드해야 할지 모르겠다는 의견이 있습니다.",
+      "source": "GitHub 이슈 #238",
+      "url": "https://github.com/ComicSparks/pikapika/issues/238",
+      "date": "2023-11-12",
+      "old": true
+     },
+     {
+      "text": "안드로이드 13 이상에서 내보낸 파일을 찾기 어렵거나 권한 설정이 필요합니다.",
+      "source": "GitHub 이슈 #320",
+      "url": "https://github.com/ComicSparks/pikapika/issues/320",
+      "date": "2025-03-25",
+      "old": true
+     }
+    ],
+    "cautions": [
+     {
+      "text": "청소년에게 제한된 콘텐츠가 포함되어 있어 주의가 필요합니다.",
+      "url": "https://github.com/ComicSparks/pikapika#readme"
+     },
+     {
+      "text": "커뮤니티 내 작성한 댓글은 삭제할 수 없으므로 신중하게 사용해야 합니다.",
+      "url": "https://github.com/ComicSparks/pikapika#readme"
+     }
+    ],
+    "asOf": "2026-12-16",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [
+    "downloaders"
+   ],
+   "cardTag": "v1.8.31",
+   "score": 7.4205,
+   "safety": {
+    "vt": null,
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": "v1.8.31",
+    "packageName": "opensource.pic2acg",
+    "certSha256": "c997dc3173091248ba9dffc359e4343160d62a21d8be7f526bae6952d86ea4a8"
+   }
+  },
+  {
    "repo": "lollipopkit/flutter_server_box",
    "name": "flutter_server_box",
    "owner": "lollipopkit",
    "avatarUrl": "https://avatars.githubusercontent.com/u/10864310?v=4",
-   "stars": 9205,
+   "stars": 9208,
    "license": "AGPL-3.0",
    "topics": [
     "ai-agents",
@@ -2939,7 +3300,7 @@
    },
    "themes": [],
    "cardTag": "v1.0.2072",
-   "score": 7.4257,
+   "score": 7.4204,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -2963,7 +3324,7 @@
    "name": "sdmaid-se",
    "owner": "d4rken-org",
    "avatarUrl": "https://avatars.githubusercontent.com/u/109539113?v=4",
-   "stars": 8603,
+   "stars": 8645,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -3060,7 +3421,7 @@
     "phone-tools"
    ],
    "cardTag": "v2.3.0-rc0",
-   "score": 7.4128,
+   "score": 7.4094,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3084,7 +3445,7 @@
    "name": "APatch",
    "owner": "bmax121",
    "avatarUrl": "https://avatars.githubusercontent.com/u/12316019?v=4",
-   "stars": 8358,
+   "stars": 8359,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -3161,7 +3522,7 @@
     "phone-tools"
    ],
    "cardTag": "11307",
-   "score": 7.3893,
+   "score": 7.3839,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3185,7 +3546,7 @@
    "name": "KeePassDX",
    "owner": "Kunzisoft",
    "avatarUrl": "https://avatars.githubusercontent.com/u/22522604?v=4",
-   "stars": 7915,
+   "stars": 7920,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -3283,7 +3644,7 @@
     "security-auth"
    ],
    "cardTag": "4.6.2",
-   "score": 7.3875,
+   "score": 7.3823,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3307,7 +3668,7 @@
    "name": "Mornye",
    "owner": "mornyeapp",
    "avatarUrl": "https://avatars.githubusercontent.com/u/275997661?v=4",
-   "stars": 8634,
+   "stars": 8648,
    "license": "LGPL-3.0",
    "topics": [
     "android",
@@ -3390,7 +3751,7 @@
     "ad-free-media"
    ],
    "cardTag": "v5.5.1",
-   "score": 7.3815,
+   "score": 7.3767,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3416,7 +3777,7 @@
    "name": "plain-app",
    "owner": "plainhub",
    "avatarUrl": "https://avatars.githubusercontent.com/u/262618287?v=4",
-   "stars": 7396,
+   "stars": 7404,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -3440,17 +3801,16 @@
     "screen-mirroring",
     "web"
    ],
-   "latestTag": "v4.0.8",
-   "latestDate": "2026-12-15",
+   "latestTag": "v4.0.9",
+   "latestDate": "2026-12-16",
    "apkCount": 2,
    "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
-   "summaryKo": "컴퓨터 브라우저로 안드로이드 스마트폰을 관리하는 오픈소스 앱",
+   "summaryKo": "컴퓨터 웹 브라우저로 안드로이드 폰을 관리하는 오픈소스 앱",
    "notesKo": {
-    "tag": "v4.0.8",
+    "tag": "v4.0.9",
     "lines": [
-     "페어링된 기기와 휴대폰의 스피커, 마이크, 카메라를 공유할 수 있습니다.",
-     "공유 중에 카메라를 전환할 수 있습니다.",
-     "홈 카드와 알림에서 로컬 서비스를 시작하거나 중지할 수 있습니다."
+     "스피커, 마이크, 카메라 권한을 개별적으로 승인할 수 있습니다.",
+     "웹 플레이어에 아티스트 탐색 및 동기화된 가사 기능이 추가되었습니다."
     ]
    },
    "screenshots": [
@@ -3462,28 +3822,28 @@
     "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png"
    ],
    "card": {
-    "oneLiner": "컴퓨터 브라우저로 안드로이드 스마트폰을 관리하는 오픈소스 앱",
-    "forWhom": "컴퓨터 화면으로 폰 사진과 파일을 쉽게 다루고 싶은 사람",
+    "oneLiner": "컴퓨터 웹 브라우저로 안드로이드 폰을 관리하는 오픈소스 앱",
+    "forWhom": "컴퓨터와 폰을 연결해 파일과 미디어를 쉽게 관리하고 싶은 사람",
     "features": [
-     "컴퓨터 브라우저에서 사진, 파일, 음악 관리하기",
-     "와이파이 네트워크를 통해 화면 미러링하기",
-     "메모와 피드 읽기 기능 사용하기"
+     "컴퓨터 브라우저로 사진, 파일, 음악 관리",
+     "로컬 네트워크를 통한 화면 미러링",
+     "메모 및 RSS 피드 읽기 기능 제공"
     ],
     "howToStart": [
-     "스마트폰과 컴퓨터를 같은 와이파이에 연결합니다.",
-     "폰에서 PlainApp을 켜고 브라우저 접근을 켭니다.",
-     "폰에 나오는 주소를 컴퓨터 브라우저에 입력합니다."
+     "폰과 컴퓨터를 같은 와이파이 네트워크에 연결합니다.",
+     "폰에서 PlainApp을 켜고 브라우저 접근 기능을 켭니다.",
+     "컴퓨터 브라우저에 폰에 표시된 주소를 입력하고 접속합니다."
     ],
     "praise": [
      {
-      "text": "앱이 멋지고 유용한 기능이 많습니다.",
+      "text": "다양한 유용한 기능이 많고 앱이 좋습니다.",
       "source": "GitHub 이슈 #65",
       "url": "https://github.com/plainhub/plain-app/issues/65",
       "date": "2023-07-07",
       "old": true
      },
      {
-      "text": "훌륭한 앱을 만들어 주셔서 감사합니다.",
+      "text": "훌륭한 앱입니다.",
       "source": "GitHub 이슈 #66",
       "url": "https://github.com/plainhub/plain-app/issues/66",
       "date": "2023-07-07",
@@ -3492,50 +3852,56 @@
     ],
     "complaints": [
      {
-      "text": "파일을 대량으로 전송할 때 멈추는 현상이 있습니다.",
+      "text": "대용량 파일을 대량으로 전송할 때 멈추거나 불편합니다.",
       "source": "GitHub 이슈 #395",
       "url": "https://github.com/plainhub/plain-app/issues/395",
       "date": "2026-12-15",
       "old": false
      },
      {
-      "text": "외장 메모리의 사진을 삭제할 때 임시로만 사라지고 지워지지 않습니다.",
-      "source": "GitHub 이슈 #387",
-      "url": "https://github.com/plainhub/plain-app/issues/387",
-      "date": "2026-11-25",
-      "old": false
+      "text": "모바일 화면에서 웹 인터페이스를 탐색하기 어렵습니다.",
+      "source": "GitHub 이슈 #189",
+      "url": "https://github.com/plainhub/plain-app/issues/189",
+      "date": "2024-06-28",
+      "old": true
      }
     ],
     "cautions": [
      {
-      "text": "전송이 취소되거나 실패하면 임시 파일이 폰 저장공간에 계속 남을 수 있습니다.",
-      "url": "https://github.com/plainhub/plain-app/issues/386"
+      "text": "업데이트 후 앱이 바로 멈추거나 실행되지 않을 수 있습니다.",
+      "url": "https://github.com/plainhub/plain-app/issues/388"
      },
      {
-      "text": "업데이트 직후 앱이 켜지지 않고 꺼지는 문제가 발생할 수 있습니다.",
-      "url": "https://github.com/plainhub/plain-app/issues/388"
+      "text": "최신 버전에서 내부 IP 주소 같은 원격 접근 상세 정보가 보이지 않을 수 있습니다.",
+      "url": "https://github.com/plainhub/plain-app/issues/396"
+     },
+     {
+      "text": "SD 카드의 사진을 브라우저에서 삭제할 때 정상적으로 지워지지 않을 수 있습니다.",
+      "url": "https://github.com/plainhub/plain-app/issues/387"
      }
     ],
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
-   "themes": [],
-   "cardTag": "v4.0.8",
-   "score": 7.3691,
+   "themes": [
+    "files-photos"
+   ],
+   "cardTag": "v4.0.9",
+   "score": 7.3695,
    "safety": {
     "vt": {
      "malicious": 1,
      "suspicious": 0,
      "engines": 66,
-     "checkedAt": "2026-12-15",
-     "asset": "PlainApp-4.0.8-64bit-Recommended.apk",
-     "sha256": "bafc493fce23a83bf84b5240f4b56a73aa6cf296bf2dabffb5bf0c09907d9bfc"
+     "checkedAt": "2026-12-16",
+     "asset": "PlainApp-4.0.9-64bit-Recommended.apk",
+     "sha256": "ca510cd1dcd8fe44989b5abb14591db77b722c6b0b02b9eb3c3c422d95ea00c2"
     },
     "attested": true,
     "attestedChecked": true,
     "trackers": [],
     "antiFeatures": [],
-    "analyzedTag": "v4.0.8",
+    "analyzedTag": "v4.0.9",
     "packageName": "com.ismartcoding.plain",
     "certSha256": "1ebcd416690e07383f927ef7fe4a2e0ad003189b4c875001b99348c2f735cec6"
    }
@@ -3545,7 +3911,7 @@
    "name": "cloudstream",
    "owner": "recloudstream",
    "avatarUrl": "https://avatars.githubusercontent.com/u/110591699?v=4",
-   "stars": 11629,
+   "stars": 11642,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -3614,7 +3980,7 @@
     "ad-free-media"
    ],
    "cardTag": "v4.9.1",
-   "score": 7.3683,
+   "score": 7.3633,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3640,7 +4006,7 @@
    "name": "web-to-app",
    "owner": "shiaho777",
    "avatarUrl": "https://avatars.githubusercontent.com/u/222622008?v=4",
-   "stars": 7536,
+   "stars": 7547,
    "license": "Unlicense",
    "topics": [
     "android",
@@ -3721,7 +4087,7 @@
    },
    "themes": [],
    "cardTag": "v3.0.0",
-   "score": 7.3498,
+   "score": 7.345,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3747,7 +4113,7 @@
    "name": "opendisplay",
    "owner": "peetzweg",
    "avatarUrl": "https://avatars.githubusercontent.com/u/839848?v=4",
-   "stars": 6938,
+   "stars": 6947,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -3769,7 +4135,7 @@
    "latestDate": "2026-12-15",
    "apkCount": 1,
    "description": "Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer.",
-   "summaryKo": "남는 기기를 맥이나 리눅스의 두 번째 모니터로 쓰는 오픈소스 앱",
+   "summaryKo": "안 쓰는 기기를 맥이나 리눅스의 두 번째 화면으로 쓰는 오픈소스 앱",
    "notesKo": {
     "tag": "v1.36.0",
     "lines": [
@@ -3781,57 +4147,46 @@
     "https://raw.githubusercontent.com/peetzweg/opendisplay/HEAD/assets/support_me_on_kofi_dark.png"
    ],
    "card": {
-    "oneLiner": "남는 기기를 맥이나 리눅스의 두 번째 모니터로 쓰는 오픈소스 앱",
-    "forWhom": "남는 아이패드나 아이폰, 구형 맥, 안드로이드 기기를 보조 모니터로 활용하고 싶은 사람",
+    "oneLiner": "안 쓰는 기기를 맥이나 리눅스의 두 번째 화면으로 쓰는 오픈소스 앱",
+    "forWhom": "남는 아이패드나 스마트폰, 구형 맥을 보조 모니터로 활용하고 싶은 분",
     "features": [
-     "USB 케이블을 연결해 지연 시간 없이 선명한 화면 전송",
-     "터치 입력과 화면 회전 지원"
+     "맥의 화면을 다른 기기에 진짜 확장 모니터로 연결",
+     "케이블 연결로 끊김 없이 빠른 화면 전송",
+     "화면을 터치하여 마우스처럼 조작 가능"
     ],
     "howToStart": [
-     "맥 또는 리눅스에 송신 앱을 설치하고, 보조로 쓸 기기에 수신 앱을 설치합니다.",
-     "USB 케이블로 연결하거나 같은 와이파이 네트워크에 접속합니다.",
-     "설정에서 화면 크기와 모드를 조절해 확장 모니터로 사용합니다."
+     "컴퓨터와 보조 화면으로 쓸 기기에 각각 프로그램을 설치합니다.",
+     "USB 케이블로 연결하거나 같은 와이파이에 연결합니다.",
+     "화면 설정에서 모니터 배열과 크기를 조절해 사용합니다."
     ],
     "praise": [
      {
-      "text": "구형 아이맥을 모니터로 유용하게 다시 쓸 수 있습니다.",
+      "text": "구형 아이맥을 최신 맥북의 모니터로 유용하게 다시 쓸 수 있습니다.",
       "source": "Hacker News 댓글",
       "url": "https://news.ycombinator.com/item?id=50266745",
       "date": "2026-10-27",
       "old": false
      }
     ],
-    "complaints": [
-     {
-      "text": "아이폰 두오에서 해상도를 바꾸면 바로 기본값으로 되돌아갑니다.",
-      "source": "GitHub 이슈 #542",
-      "url": "https://github.com/peetzweg/opendisplay/issues/542",
-      "date": "2026-12-02",
-      "old": false
-     }
-    ],
+    "complaints": [],
     "cautions": [
      {
-      "text": "맥 화면을 캡처하는 방식이라 맥 메뉴 바에 보라색 녹화 표시가 나타납니다.",
+      "text": "맥 앱에서 로컬 네트워크 권한을 켜지 않으면 기기를 찾지 못할 수 있습니다.",
       "url": "https://github.com/peetzweg/opendisplay#readme"
      },
      {
-      "text": "와이파이 연결 시 맥과 기기 모두 로컬 네트워크 권한이 필요합니다.",
-      "url": "https://github.com/peetzweg/opendisplay#readme"
-     },
-     {
-      "text": "충전 전용 케이블은 안 되며 데이터 전송이 되는 USB 케이블을 써야 합니다.",
+      "text": "충전만 되는 케이블은 안 되며 데이터 전송이 되는 케이블을 써야 합니다.",
       "url": "https://github.com/peetzweg/opendisplay#readme"
      }
     ],
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
    "themes": [
     "downloaders"
    ],
-   "cardTag": "v1.33.0",
-   "score": 7.3413,
+   "cardTag": "v1.36.0",
+   "score": 7.3364,
    "safety": {
     "vt": null,
     "attested": false,
@@ -3848,7 +4203,7 @@
    "name": "android-ad-cleaner",
    "owner": "rddmwmddr",
    "avatarUrl": "https://avatars.githubusercontent.com/u/5119232?v=4",
-   "stars": 9734,
+   "stars": 9760,
    "license": "MIT",
    "topics": [
     "adb",
@@ -3934,7 +4289,7 @@
     "phone-tools"
    ],
    "cardTag": "v0.4.5",
-   "score": 7.3404,
+   "score": 7.3361,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -3960,7 +4315,7 @@
    "name": "TwinDesk",
    "owner": "InukaAsith",
    "avatarUrl": "https://avatars.githubusercontent.com/u/70461117?v=4",
-   "stars": 6482,
+   "stars": 6550,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -4068,7 +4423,7 @@
     "files-photos"
    ],
    "cardTag": "v3.3.5",
-   "score": 7.3118,
+   "score": 7.3108,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -4094,7 +4449,7 @@
    "name": "PipePipe",
    "owner": "InfinityLoop1308",
    "avatarUrl": "https://avatars.githubusercontent.com/u/96324692?v=4",
-   "stars": 7467,
+   "stars": 7470,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -4182,7 +4537,7 @@
     "downloaders"
    ],
    "cardTag": "v5.6.2",
-   "score": 7.3075,
+   "score": 7.3021,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -4211,7 +4566,7 @@
    "name": "SoloPi",
    "owner": "alipay",
    "avatarUrl": "https://avatars.githubusercontent.com/u/1299356?v=4",
-   "stars": 6959,
+   "stars": 6986,
    "license": "Apache-2.0",
    "topics": [
     "adb",
@@ -4293,7 +4648,7 @@
    },
    "themes": [],
    "cardTag": "2.0.1",
-   "score": 7.2988,
+   "score": 7.295,
    "safety": {
     "vt": null,
     "attested": false,
@@ -4312,7 +4667,7 @@
    "name": "Anki-Android",
    "owner": "ankidroid",
    "avatarUrl": "https://avatars.githubusercontent.com/u/3320903?v=4",
-   "stars": 12473,
+   "stars": 12479,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -4384,7 +4739,7 @@
    },
    "themes": [],
    "cardTag": "v2.25.3",
-   "score": 7.2727,
+   "score": 7.2674,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -4413,7 +4768,7 @@
    "name": "AutoJs6",
    "owner": "SuperMonster003",
    "avatarUrl": "https://avatars.githubusercontent.com/u/30370009?v=4",
-   "stars": 6788,
+   "stars": 6790,
    "license": "MPL-2.0",
    "topics": [
     "android",
@@ -4492,7 +4847,7 @@
    },
    "themes": [],
    "cardTag": "v6.8.1",
-   "score": 7.2715,
+   "score": 7.2662,
    "safety": {
     "vt": {
      "malicious": 2,
@@ -4516,7 +4871,7 @@
    "name": "android-sms-gateway",
    "owner": "capcom6",
    "avatarUrl": "https://avatars.githubusercontent.com/u/26476232?v=4",
-   "stars": 6127,
+   "stars": 6129,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -4597,7 +4952,7 @@
    },
    "themes": [],
    "cardTag": "v1.79.7",
-   "score": 7.2599,
+   "score": 7.2546,
    "safety": {
     "vt": {
      "malicious": 5,
@@ -4623,7 +4978,7 @@
    "name": "koreader",
    "owner": "koreader",
    "avatarUrl": "https://avatars.githubusercontent.com/u/3957564?v=4",
-   "stars": 31829,
+   "stars": 31838,
    "license": "AGPL-3.0",
    "topics": [
     "cbz",
@@ -4709,7 +5064,7 @@
     "reading-news"
    ],
    "cardTag": "v2026.07.1",
-   "score": 7.2576,
+   "score": 7.2523,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -4733,7 +5088,7 @@
    "name": "ytdlnis",
    "owner": "deniscerri",
    "avatarUrl": "https://avatars.githubusercontent.com/u/64997243?v=4",
-   "stars": 11598,
+   "stars": 11610,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -4832,7 +5187,7 @@
     "downloaders"
    ],
    "cardTag": "v1.9.1.1",
-   "score": 7.2521,
+   "score": 7.2471,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -4856,7 +5211,7 @@
    "name": "shattered-pixel-dungeon",
    "owner": "00-Evan",
    "avatarUrl": "https://avatars.githubusercontent.com/u/2347603?v=4",
-   "stars": 6971,
+   "stars": 6974,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -4936,7 +5291,7 @@
    },
    "themes": [],
    "cardTag": "v4.0.3",
-   "score": 7.2338,
+   "score": 7.2285,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -4960,7 +5315,7 @@
    "name": "AmazeFileManager",
    "owner": "TeamAmaze",
    "avatarUrl": "https://avatars.githubusercontent.com/u/30984365?v=4",
-   "stars": 6509,
+   "stars": 6512,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -5042,7 +5397,7 @@
     "files-photos"
    ],
    "cardTag": "v3.11.5",
-   "score": 7.2259,
+   "score": 7.2206,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -5071,7 +5426,7 @@
    "name": "termux-x11",
    "owner": "termux",
    "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4",
-   "stars": 5347,
+   "stars": 5349,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -5157,7 +5512,7 @@
    },
    "themes": [],
    "cardTag": "nightly",
-   "score": 7.2172,
+   "score": 7.2119,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -5181,7 +5536,7 @@
    "name": "namida",
    "owner": "namidaco",
    "avatarUrl": "https://avatars.githubusercontent.com/u/125698776?v=4",
-   "stars": 7112,
+   "stars": 7117,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -5281,7 +5636,7 @@
     "downloaders"
    ],
    "cardTag": "v8.6.7",
-   "score": 7.2151,
+   "score": 7.2099,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -5305,7 +5660,7 @@
    "name": "Kvaesitso",
    "owner": "MM2-0",
    "avatarUrl": "https://avatars.githubusercontent.com/u/15646950?v=4",
-   "stars": 5512,
+   "stars": 5514,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -5390,7 +5745,7 @@
    },
    "themes": [],
    "cardTag": "v1.42.1",
-   "score": 7.214,
+   "score": 7.2087,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -5410,11 +5765,119 @@
    }
   },
   {
+   "repo": "jhaizhou-ops/S2Arm",
+   "name": "S2Arm",
+   "owner": "jhaizhou-ops",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/258432107?v=4",
+   "stars": 5071,
+   "license": "Apache-2.0",
+   "topics": [
+    "android",
+    "apple-silicon",
+    "arm64",
+    "game-porting",
+    "ios",
+    "ipados",
+    "macos",
+    "metal",
+    "s2arm",
+    "static-recompilation",
+    "switch",
+    "vulkan"
+   ],
+   "latestTag": "v0.8.3",
+   "latestDate": "2026-12-14",
+   "apkCount": 1,
+   "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+   "summaryKo": "아이폰과 안드로이드에서 스위치 게임을 즐기는 앱",
+   "notesKo": {
+    "tag": "v0.8.3",
+    "lines": [
+     "Windows 출판 시 일부 게임에 미리 컴파일된 셰이더가 누락되던 문제를 수정했습니다.",
+     "Windows에서 출판 시 셰이더가 미리 준비되도록 수정했습니다.",
+     "셰이더를 미리 준비하지 못한 경우 완료 페이지에 표시되도록 했습니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/HEAD/docs/images/s2arm-wordmark.png",
+    "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/HEAD/docs/images/v060/poster-01.en.png",
+    "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/HEAD/docs/images/v060/poster-02.en.png"
+   ],
+   "card": {
+    "oneLiner": "아이폰과 안드로이드에서 스위치 게임을 즐기는 앱",
+    "forWhom": "아이폰, 아이패드, 맥, 안드로이드 기기에서 스위치 게임을 실행하고 싶은 사용자",
+    "features": [
+     "컴퓨터에서 게임을 내보내어 휴대폰으로 전송",
+     "게임 화면을 언제든지 저장하고 다시 불러오기",
+     "안드로이드 및 애플 기기 지원"
+    ],
+    "howToStart": [
+     "컴퓨터에서 맥 또는 윈도우용 실행기를 내려받아 엽니다.",
+     "게임과 키 파일을 함께 가져오기 한 뒤 휴대폰에 설치합니다.",
+     "휴대폰에서 앱을 열고 게임을 선택해 즐깁니다."
+    ],
+    "praise": [
+     {
+      "text": "간단하게 글을 남기며 긍정적인 반응을 보였습니다.",
+      "source": "GitHub 이슈 #3174",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/3174",
+      "date": "2026-12-14",
+      "old": false
+     }
+    ],
+    "complaints": [
+     {
+      "text": "식물과 나무가 깜빡이고 赛道 화면 미리보기 때 소리가 끊기는 문제가 있습니다.",
+      "source": "GitHub 이슈 #1575",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/1575",
+      "date": "2026-11-18",
+      "old": false
+     },
+     {
+      "text": "아카莱之塔 주변을 이동할 때怨念边缘에 검은 줄이 나타납니다.",
+      "source": "GitHub 이슈 #1783",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/1783",
+      "date": "2026-11-20",
+      "old": false
+     }
+    ],
+    "cautions": [
+     {
+      "text": "아이폰에서 별이 되어라 실행 시 일부 화면이 까맣게 나옵니다.",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/2533"
+     },
+     {
+      "text": "안드로이드 일부 기기에서 캐릭터를 만든 뒤 소리만 나오고 화면이 까맣게 될 수 있습니다.",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/2655"
+     },
+     {
+      "text": "윈도우에서 일부 게임을 내보낼 때 미리 준비된 셰이더가 누락될 수 있습니다.",
+      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3"
+     }
+    ],
+    "asOf": "2026-12-14",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [],
+   "cardTag": "v0.8.3",
+   "score": 7.1942,
+   "safety": {
+    "vt": null,
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": "v0.8.3",
+    "packageName": "org.s2arm.android",
+    "certSha256": "5f058bb7142b512fcb107e6e33b7a5fd360bf1372110a7fc8a853f68935c3e04"
+   }
+  },
+  {
    "repo": "deckerst/aves",
    "name": "aves",
    "owner": "deckerst",
    "avatarUrl": "https://avatars.githubusercontent.com/u/13898333?v=4",
-   "stars": 5672,
+   "stars": 5674,
    "license": "BSD-3-Clause",
    "topics": [
     "android",
@@ -5505,7 +5968,7 @@
     "files-photos"
    ],
    "cardTag": "v1.15.14",
-   "score": 7.199,
+   "score": 7.1937,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -5606,7 +6069,7 @@
    },
    "themes": [],
    "cardTag": "v2.3.2",
-   "score": 7.1988,
+   "score": 7.1933,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -5626,119 +6089,11 @@
    }
   },
   {
-   "repo": "jhaizhou-ops/S2Arm",
-   "name": "S2Arm",
-   "owner": "jhaizhou-ops",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/258432107?v=4",
-   "stars": 5055,
-   "license": "Apache-2.0",
-   "topics": [
-    "android",
-    "apple-silicon",
-    "arm64",
-    "game-porting",
-    "ios",
-    "ipados",
-    "macos",
-    "metal",
-    "s2arm",
-    "static-recompilation",
-    "switch",
-    "vulkan"
-   ],
-   "latestTag": "v0.8.3",
-   "latestDate": "2026-12-14",
-   "apkCount": 1,
-   "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
-   "summaryKo": "아이폰과 안드로이드에서 스위치 게임을 즐기는 앱",
-   "notesKo": {
-    "tag": "v0.8.3",
-    "lines": [
-     "Windows 출판 시 일부 게임에 미리 컴파일된 셰이더가 누락되던 문제를 수정했습니다.",
-     "Windows에서 출판 시 셰이더가 미리 준비되도록 수정했습니다.",
-     "셰이더를 미리 준비하지 못한 경우 완료 페이지에 표시되도록 했습니다."
-    ]
-   },
-   "screenshots": [
-    "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/HEAD/docs/images/s2arm-wordmark.png",
-    "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/HEAD/docs/images/v060/poster-01.en.png",
-    "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/HEAD/docs/images/v060/poster-02.en.png"
-   ],
-   "card": {
-    "oneLiner": "아이폰과 안드로이드에서 스위치 게임을 즐기는 앱",
-    "forWhom": "아이폰, 아이패드, 맥, 안드로이드 기기에서 스위치 게임을 실행하고 싶은 사용자",
-    "features": [
-     "컴퓨터에서 게임을 내보내어 휴대폰으로 전송",
-     "게임 화면을 언제든지 저장하고 다시 불러오기",
-     "안드로이드 및 애플 기기 지원"
-    ],
-    "howToStart": [
-     "컴퓨터에서 맥 또는 윈도우용 실행기를 내려받아 엽니다.",
-     "게임과 키 파일을 함께 가져오기 한 뒤 휴대폰에 설치합니다.",
-     "휴대폰에서 앱을 열고 게임을 선택해 즐깁니다."
-    ],
-    "praise": [
-     {
-      "text": "간단하게 글을 남기며 긍정적인 반응을 보였습니다.",
-      "source": "GitHub 이슈 #3174",
-      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/3174",
-      "date": "2026-12-14",
-      "old": false
-     }
-    ],
-    "complaints": [
-     {
-      "text": "식물과 나무가 깜빡이고 赛道 화면 미리보기 때 소리가 끊기는 문제가 있습니다.",
-      "source": "GitHub 이슈 #1575",
-      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/1575",
-      "date": "2026-11-18",
-      "old": false
-     },
-     {
-      "text": "아카莱之塔 주변을 이동할 때怨念边缘에 검은 줄이 나타납니다.",
-      "source": "GitHub 이슈 #1783",
-      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/1783",
-      "date": "2026-11-20",
-      "old": false
-     }
-    ],
-    "cautions": [
-     {
-      "text": "아이폰에서 별이 되어라 실행 시 일부 화면이 까맣게 나옵니다.",
-      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/2533"
-     },
-     {
-      "text": "안드로이드 일부 기기에서 캐릭터를 만든 뒤 소리만 나오고 화면이 까맣게 될 수 있습니다.",
-      "url": "https://github.com/jhaizhou-ops/S2Arm/issues/2655"
-     },
-     {
-      "text": "윈도우에서 일부 게임을 내보낼 때 미리 준비된 셰이더가 누락될 수 있습니다.",
-      "url": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.3"
-     }
-    ],
-    "asOf": "2026-12-14",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [],
-   "cardTag": "v0.8.3",
-   "score": 7.1983,
-   "safety": {
-    "vt": null,
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "v0.8.3",
-    "packageName": "org.s2arm.android",
-    "certSha256": "5f058bb7142b512fcb107e6e33b7a5fd360bf1372110a7fc8a853f68935c3e04"
-   }
-  },
-  {
    "repo": "Chevey339/kelivo",
    "name": "kelivo",
    "owner": "Chevey339",
    "avatarUrl": "https://avatars.githubusercontent.com/u/49580479?v=4",
-   "stars": 5019,
+   "stars": 5027,
    "license": "AGPL-3.0",
    "topics": [
     "ai",
@@ -5832,7 +6187,7 @@
    },
    "themes": [],
    "cardTag": "v1.3.10",
-   "score": 7.1952,
+   "score": 7.1904,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -5858,7 +6213,7 @@
    "name": "NeriPlayer",
    "owner": "cwuom",
    "avatarUrl": "https://avatars.githubusercontent.com/u/74239856?v=4",
-   "stars": 4947,
+   "stars": 4963,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -5885,11 +6240,10 @@
    "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
    "summaryKo": "다양한 플랫폼과 자체 서버의 음악을 모아 듣는 안드로이드 플레이어",
    "notesKo": {
-    "tag": "NeriPlayer-13a2b4b05.12061521",
+    "tag": "NeriPlayer-6eb9ed1c6.12151657",
     "lines": [
-     "증량 업데이트 패치를 지원하는 앱 내 업데이트 기능 추가",
-     "노래별 响度 기억 및 게인 상한 설정 추가",
-     "로컬 및 txt/csv 사용자 정의 순서 歌单 导入 지원"
+     "앱 로케일 및 위젯 바인더 호출 성능을 최적화했습니다.",
+     "재생 및 UI 관련 버그와 성능이 개선되었습니다."
     ]
    },
    "screenshots": [],
@@ -5955,7 +6309,7 @@
    },
    "themes": [],
    "cardTag": "NeriPlayer-6eb9ed1c6.12151657",
-   "score": 7.1944,
+   "score": 7.1904,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -5979,7 +6333,7 @@
    "name": "net-merge",
    "owner": "net-merge",
    "avatarUrl": "https://avatars.githubusercontent.com/u/347272816?v=4",
-   "stars": 4911,
+   "stars": 4920,
    "license": "MIT",
    "topics": [
     "android",
@@ -6001,13 +6355,12 @@
    "latestDate": "2026-12-15",
    "apkCount": 9,
    "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
-   "summaryKo": "여러 인터넷 연결을 하나로 묶어 속도를 더해 주는 앱",
+   "summaryKo": "여러 인터넷 연결을 하나로 합쳐 속도를 높여 주는 도구입니다.",
    "notesKo": {
-    "tag": "v0.4.5",
+    "tag": "v0.4.6",
     "lines": [
-     "제공자 이름 조회를 자체 서비스로 변경했습니다.",
-     "윈도우 트레이 메뉴가 닫히지 않던 문제를 고쳤습니다.",
-     "임시 폴더 관련 보안 취약점을 수정했습니다."
+     "인터넷 연결을 확인할 수 있는 인터넷 체크 기능이 추가되었습니다.",
+     "윈도우 환경에서 SOCKS5 프록시 응답 거부 오류를 수정했습니다."
     ]
    },
    "screenshots": [
@@ -6017,21 +6370,21 @@
     "https://raw.githubusercontent.com/net-merge/net-merge/HEAD/docs/routengine-overview-light.png"
    ],
    "card": {
-    "oneLiner": "여러 인터넷 연결을 하나로 묶어 속도를 더해 주는 앱",
-    "forWhom": "와이파이와 유선 인터넷, 핫스팟을 함께 써서 속도를 높이고 싶은 사람",
+    "oneLiner": "여러 인터넷 연결을 하나로 합쳐 속도를 높여 주는 도구입니다.",
+    "forWhom": "와이파이와 유선 인터넷 등을 함께 써서 다운로드 속도를 높이고 싶은 사람",
     "features": [
-     "여러 네트워크 연결을 동시에 사용",
-     "윈도우, 맥, 리눅스, 안드로이드 지원",
-     "계정이나 서버, 가상 사설망 없이 무료로 사용"
+     "와이파이, 이더넷, 핫스팟 등 여러 인터넷 연결을 동시에 사용",
+     "별도의 계정이나 서버, 가상 사설망(VPN) 없이 작동",
+     "빠른 연결에 더 많은 연결을 할당하여 효율적으로 분산"
     ],
     "howToStart": [
-     "운영체제에 맞는 설치 명령어나 파일을 내려받아 설치합니다.",
-     "실행 후 작업 표시줄이나 메뉴 바에서 아이콘을 확인합니다.",
-     "필요한 네트워크 연결을 켜고 속도 합치기를 시작합니다."
+     "맥과 리눅스는 안내된 명령어 코드를 터미널에 붙여넣어 설치합니다.",
+     "윈도우는 파워쉘에 명령어 코드를 붙여넣거나 설치 파일을 받아 실행합니다.",
+     "설치 후 메뉴 막대나 트레이에 나타난 아이콘을 통해 시작합니다."
     ],
     "praise": [
      {
-      "text": "오랫동안 찾던 기능을 제공해 주는 놀라운 앱입니다.",
+      "text": "앱이 정말 놀랍고 오랫동안 찾던 기능입니다.",
       "source": "GitHub 이슈 #68",
       "url": "https://github.com/net-merge/net-merge/issues/68",
       "date": "2026-10-30",
@@ -6040,42 +6393,38 @@
     ],
     "complaints": [
      {
-      "text": "안드로이드 버전에서 켜자마자 바로 꺼지는 현상이 있습니다.",
-      "source": "GitHub 이슈 #115",
-      "url": "https://github.com/net-merge/net-merge/issues/115",
-      "date": "2026-12-04",
-      "old": false
-     },
-     {
-      "text": "오랫동안 켜두면 메모리와 중앙처리장치 사용량이 매우 높아집니다.",
+      "text": "오랫동안 켜 두면 메모리와 CPU 사용량이 지나치게 높아집니다.",
       "source": "GitHub 이슈 #119",
       "url": "https://github.com/net-merge/net-merge/issues/119",
       "date": "2026-12-09",
+      "old": false
+     },
+     {
+      "text": "안드로이드 버전에서 켜자마자 바로 꺼지는 문제가 있습니다.",
+      "source": "GitHub 이슈 #115",
+      "url": "https://github.com/net-merge/net-merge/issues/115",
+      "date": "2026-12-04",
       "old": false
      }
     ],
     "cautions": [
      {
-      "text": "가상 사설망이 켜져 있으면 연결을 묶지 못할 수 있습니다.",
+      "text": "가상 사설망(VPN)이 켜져 있으면 합치기 기능이 작동하지 않을 수 있습니다.",
       "url": "https://github.com/net-merge/net-merge/issues/49"
      },
      {
-      "text": "디지털 서명이 없어 윈도우에서 경고나 차단이 발생할 수 있습니다.",
-      "url": "https://github.com/net-merge/net-merge/issues/88"
-     },
-     {
-      "text": "하나의 연결만 사용하는 단일 파일 다운로드에는 속도 향상이 없습니다.",
-      "url": "https://github.com/net-merge/net-merge#readme"
+      "text": "안드로이드 APK 설치나 실행에 문제가 생길 수 있습니다.",
+      "url": "https://github.com/net-merge/net-merge/issues/36"
      }
     ],
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
    "themes": [
     "network-vpn"
    ],
-   "cardTag": "v0.4.5",
-   "score": 7.1913,
+   "cardTag": "v0.4.6",
+   "score": 7.1866,
    "safety": {
     "vt": null,
     "attested": false,
@@ -6092,7 +6441,7 @@
    "name": "Android",
    "owner": "duckduckgo",
    "avatarUrl": "https://avatars.githubusercontent.com/u/342708?v=4",
-   "stars": 4959,
+   "stars": 4960,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -6107,9 +6456,9 @@
    "description": "DuckDuckGo Android App",
    "summaryKo": "프라이버시를 보호하는 안드로이드용 웹 브라우저",
    "notesKo": {
-    "tag": "5.307.0",
+    "tag": "5.308.0",
     "lines": [
-     "버그 수정 및 기타 성능이 개선되었습니다."
+     "버그 수정 및 성능이 개선되었습니다."
     ]
    },
    "screenshots": [
@@ -6179,7 +6528,7 @@
     "network-vpn"
    ],
    "cardTag": "5.308.0",
-   "score": 7.19,
+   "score": 7.1846,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -6201,109 +6550,11 @@
    }
   },
   {
-   "repo": "txthinking/brook",
-   "name": "brook",
-   "owner": "txthinking",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/1241807?v=4",
-   "stars": 15217,
-   "license": "GPL-3.0",
-   "topics": [
-    "android",
-    "cross-platform",
-    "decryption",
-    "encryption",
-    "ios",
-    "linux",
-    "macos",
-    "mitm",
-    "network-analysis",
-    "network-monitoring",
-    "network-programming",
-    "network-security",
-    "openwrt",
-    "packet-capture",
-    "proxy",
-    "socks5",
-    "tls",
-    "vpn",
-    "windows",
-    "zero-configuration"
-   ],
-   "latestTag": "v20270101",
-   "latestDate": "2026-09-14",
-   "apkCount": 1,
-   "description": "A cross-platform programmable network tool",
-   "summaryKo": "여러 운영체제를 지원하는 프로그래밍 가능한 네트워크 도구입니다.",
-   "screenshots": [],
-   "card": {
-    "oneLiner": "여러 운영체제를 지원하는 프로그래밍 가능한 네트워크 도구입니다.",
-    "forWhom": "네트워크 연결과 트래픽을 관리하려는 개발자 및 사용자",
-    "features": [
-     "다양한 플랫폼 지원",
-     "서버와 클라이언트 구성 가능",
-     "네트워크 패킷 분석 및 모니터링"
-    ],
-    "howToStart": [
-     "릴리스 페이지에서 기기에 맞는 앱을 내려받습니다.",
-     "서버와 클라이언트 설정을 확인합니다.",
-     "네트워크 환경에 맞춰 연결을 실행합니다."
-    ],
-    "praise": [
-     {
-      "text": "매우 유용한 네트워크 도구입니다.",
-      "source": "Hacker News 댓글",
-      "url": "https://news.ycombinator.com/item?id=45056795",
-      "date": "2025-08-28",
-      "old": false
-     },
-     {
-      "text": "개발자가 네트워크 패킷을 잡고 상태를 분석하는 데 유용합니다.",
-      "source": "GitHub 이슈 #713",
-      "url": "https://github.com/txthinking/brook/issues/713",
-      "date": "2020-09-04",
-      "old": true
-     }
-    ],
-    "complaints": [
-     {
-      "text": "안드로이드 버전에서 처음 실행 시 화면이 하얗게 나오는 문제가 있습니다.",
-      "source": "GitHub 이슈 #196",
-      "url": "https://github.com/txthinking/brook/issues/196",
-      "date": "2018-03-17",
-      "old": true
-     }
-    ],
-    "cautions": [
-     {
-      "text": "서버 구현에 일부 탐지될 수 있는 결함이 보고된 적이 있어 소프트웨어 업데이트가 필요합니다.",
-      "url": "https://github.com/txthinking/brook/issues/708"
-     }
-    ],
-    "asOf": "2026-11-17",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [
-    "network-vpn"
-   ],
-   "cardTag": "v20270101",
-   "score": 7.1782,
-   "safety": {
-    "vt": null,
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "v20270101",
-    "packageName": "txthinking.brook",
-    "certSha256": "ac96e4327a382fe92c1de9791469a3be4e2abed2e50f8d7c69e9557b62811036"
-   }
-  },
-  {
    "repo": "nova-video-player/aos-AVP",
    "name": "aos-AVP",
    "owner": "nova-video-player",
    "avatarUrl": "https://avatars.githubusercontent.com/u/39300865?v=4",
-   "stars": 4884,
+   "stars": 4889,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -6386,7 +6637,7 @@
     "ad-free-media"
    ],
    "cardTag": "v6.6.14",
-   "score": 7.1779,
+   "score": 7.1729,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -6411,11 +6662,109 @@
    }
   },
   {
+   "repo": "txthinking/brook",
+   "name": "brook",
+   "owner": "txthinking",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/1241807?v=4",
+   "stars": 15218,
+   "license": "GPL-3.0",
+   "topics": [
+    "android",
+    "cross-platform",
+    "decryption",
+    "encryption",
+    "ios",
+    "linux",
+    "macos",
+    "mitm",
+    "network-analysis",
+    "network-monitoring",
+    "network-programming",
+    "network-security",
+    "openwrt",
+    "packet-capture",
+    "proxy",
+    "socks5",
+    "tls",
+    "vpn",
+    "windows",
+    "zero-configuration"
+   ],
+   "latestTag": "v20270101",
+   "latestDate": "2026-09-14",
+   "apkCount": 1,
+   "description": "A cross-platform programmable network tool",
+   "summaryKo": "여러 운영체제를 지원하는 프로그래밍 가능한 네트워크 도구입니다.",
+   "screenshots": [],
+   "card": {
+    "oneLiner": "여러 운영체제를 지원하는 프로그래밍 가능한 네트워크 도구입니다.",
+    "forWhom": "네트워크 연결과 트래픽을 관리하려는 개발자 및 사용자",
+    "features": [
+     "다양한 플랫폼 지원",
+     "서버와 클라이언트 구성 가능",
+     "네트워크 패킷 분석 및 모니터링"
+    ],
+    "howToStart": [
+     "릴리스 페이지에서 기기에 맞는 앱을 내려받습니다.",
+     "서버와 클라이언트 설정을 확인합니다.",
+     "네트워크 환경에 맞춰 연결을 실행합니다."
+    ],
+    "praise": [
+     {
+      "text": "매우 유용한 네트워크 도구입니다.",
+      "source": "Hacker News 댓글",
+      "url": "https://news.ycombinator.com/item?id=45056795",
+      "date": "2025-08-28",
+      "old": false
+     },
+     {
+      "text": "개발자가 네트워크 패킷을 잡고 상태를 분석하는 데 유용합니다.",
+      "source": "GitHub 이슈 #713",
+      "url": "https://github.com/txthinking/brook/issues/713",
+      "date": "2020-09-04",
+      "old": true
+     }
+    ],
+    "complaints": [
+     {
+      "text": "안드로이드 버전에서 처음 실행 시 화면이 하얗게 나오는 문제가 있습니다.",
+      "source": "GitHub 이슈 #196",
+      "url": "https://github.com/txthinking/brook/issues/196",
+      "date": "2018-03-17",
+      "old": true
+     }
+    ],
+    "cautions": [
+     {
+      "text": "서버 구현에 일부 탐지될 수 있는 결함이 보고된 적이 있어 소프트웨어 업데이트가 필요합니다.",
+      "url": "https://github.com/txthinking/brook/issues/708"
+     }
+    ],
+    "asOf": "2026-11-17",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [
+    "network-vpn"
+   ],
+   "cardTag": "v20270101",
+   "score": 7.1728,
+   "safety": {
+    "vt": null,
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": "v20270101",
+    "packageName": "txthinking.brook",
+    "certSha256": "ac96e4327a382fe92c1de9791469a3be4e2abed2e50f8d7c69e9557b62811036"
+   }
+  },
+  {
    "repo": "samolego/Canta",
    "name": "Canta",
    "owner": "samolego",
    "avatarUrl": "https://avatars.githubusercontent.com/u/34912839?v=4",
-   "stars": 8514,
+   "stars": 8545,
    "license": "LGPL-3.0",
    "topics": [
     "android",
@@ -6494,7 +6843,7 @@
     "privacy"
    ],
    "cardTag": "v4.1.0",
-   "score": 7.1727,
+   "score": 7.1687,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -6518,7 +6867,7 @@
    "name": "FairEmail",
    "owner": "M66B",
    "avatarUrl": "https://avatars.githubusercontent.com/u/259573?v=4",
-   "stars": 4886,
+   "stars": 4888,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -6603,7 +6952,7 @@
     "privacy"
    ],
    "cardTag": "1.2344",
-   "score": 7.1726,
+   "score": 7.1673,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -6625,11 +6974,111 @@
    }
   },
   {
+   "repo": "ProtonVPN/android-app",
+   "name": "android-app",
+   "owner": "ProtonVPN",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/25028530?v=4",
+   "stars": 4444,
+   "license": "GPL-3.0",
+   "topics": [
+    "android",
+    "ikev2",
+    "java",
+    "kotlin",
+    "openvpn",
+    "protonvpn",
+    "strongswan",
+    "vpn"
+   ],
+   "latestTag": "5.22.38.0",
+   "latestDate": "2026-12-15",
+   "apkCount": 2,
+   "description": "Official ProtonVPN Android app",
+   "summaryKo": "안드로이드용 ProtonVPN 오픈소스 앱",
+   "notesKo": {
+    "tag": "5.22.38.0",
+    "lines": [
+     "안드로이드 TV에서 앱을 종료할 때 뒤로 가기를 두 번 눌러야 하던 버그를 수정했습니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/ProtonVPN/android-app/master/metadata/en-US/images/phoneScreenshots/2.jpg",
+    "https://raw.githubusercontent.com/ProtonVPN/android-app/master/metadata/en-US/images/phoneScreenshots/3.jpg",
+    "https://raw.githubusercontent.com/ProtonVPN/android-app/master/metadata/en-US/images/phoneScreenshots/4.jpg",
+    "https://raw.githubusercontent.com/ProtonVPN/android-app/master/metadata/en-US/images/phoneScreenshots/5.jpg"
+   ],
+   "card": {
+    "oneLiner": "안드로이드용 ProtonVPN 오픈소스 앱",
+    "forWhom": "안드로이드 기기에서 VPN을 쓰려는 사용자",
+    "features": [
+     "구글 플레이, F-Droid 및 깃허브를 통해 설치 가능",
+     "GPL-3.0 오픈소스 라이선스 적용"
+    ],
+    "howToStart": [
+     "안드로이드 스토어에서 앱을 내려받습니다.",
+     "앱을 실행하여 연결을 설정합니다."
+    ],
+    "praise": [
+     {
+      "text": "앱 디자인이 아름답게 바뀌었습니다.",
+      "source": "Lemmy 댓글",
+      "url": "https://lemmy.dbzer0.com/post/17302914",
+      "date": "2024-03-27",
+      "old": true
+     }
+    ],
+    "complaints": [
+     {
+      "text": "일부 국가에서 연결 시간 초과 문제가 발생합니다.",
+      "source": "Hacker News 댓글",
+      "url": "https://news.ycombinator.com/item?id=41173562",
+      "date": "2024-08-06",
+      "old": true
+     }
+    ],
+    "cautions": [
+     {
+      "text": "일부 버전에서 추적 관련 데이터 전송이 보고되었습니다.",
+      "url": "https://github.com/ProtonVPN/android-app/issues/176"
+     }
+    ],
+    "asOf": "2026-12-16",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [
+    "network-vpn"
+   ],
+   "cardTag": "5.22.38.0",
+   "score": 7.1424,
+   "safety": {
+    "vt": {
+     "malicious": 0,
+     "suspicious": 0,
+     "engines": 62,
+     "checkedAt": "2026-12-16",
+     "asset": "ProtonVPN-5.22.38.0.605223800.-production-vanilla-direct-release.apk",
+     "sha256": "b3ba263f29afb22623b2e169a5d8b9e3b5a6d24ca7da69c58ef1a13ad361bc75"
+    },
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [
+     "오류 보고"
+    ],
+    "analyzedTag": "5.22.38.0",
+    "packageName": "ch.protonvpn.android",
+    "certSha256": "dcc9439ec1a6c6a8d0203f3423ee42bcc8b970628e53cb73a0393f398dd5b853",
+    "crashReporters": [
+     "Sentry"
+    ]
+   }
+  },
+  {
    "repo": "termux/termux-api",
    "name": "termux-api",
    "owner": "termux",
    "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4",
-   "stars": 4859,
+   "stars": 4864,
    "license": null,
    "topics": [
     "android",
@@ -6696,7 +7145,7 @@
    },
    "themes": [],
    "cardTag": "v0.54.1",
-   "score": 7.1428,
+   "score": 7.1378,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -6806,7 +7255,7 @@
     "ad-free-media"
    ],
    "cardTag": "v0.20.2",
-   "score": 7.1391,
+   "score": 7.1336,
    "safety": {
     "vt": null,
     "attested": false,
@@ -6828,7 +7277,7 @@
    "name": "nanoMuse",
    "owner": "nano-muse",
    "avatarUrl": "https://avatars.githubusercontent.com/u/332792686?v=4",
-   "stars": 4547,
+   "stars": 4573,
    "license": "GPL-3.0",
    "topics": [
     "agent-skills",
@@ -6927,7 +7376,7 @@
    },
    "themes": [],
    "cardTag": "v1.0.11",
-   "score": 7.1304,
+   "score": 7.1274,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -6952,11 +7401,122 @@
    }
   },
   {
+   "repo": "flectar/mail",
+   "name": "mail",
+   "owner": "flectar",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/92962995?v=4",
+   "stars": 4900,
+   "license": "AGPL-3.0",
+   "topics": [
+    "android",
+    "caldav",
+    "calendar",
+    "contacts",
+    "cross-platform",
+    "desktop-app",
+    "email",
+    "email-client",
+    "groupware",
+    "imap",
+    "ios",
+    "jmap",
+    "lightweight",
+    "linux",
+    "macos",
+    "mail-client",
+    "rust",
+    "slint",
+    "smtp",
+    "windows"
+   ],
+   "latestTag": "v0.1.0-beta.1",
+   "latestDate": "2026-12-03",
+   "apkCount": 1,
+   "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+   "summaryKo": "가볍고 빠르게 동작하는 오픈소스 이메일, 캘린더, 주소록 앱",
+   "notesKo": {
+    "tag": "v0.1.0-beta.1",
+    "lines": [
+     "기기 간 설정을 동기화하는 Flectar Mail Sync가 추가되었습니다.",
+     "탭과 창 기능 및 향상된 메일 작성기를 제공합니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1-inbox.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2-message.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3-calendar.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4-contacts.png",
+    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5-inbox-dark.png"
+   ],
+   "card": {
+    "oneLiner": "가볍고 빠르게 동작하는 오픈소스 이메일, 캘린더, 주소록 앱",
+    "forWhom": "가볍고 빠른 이메일 클라이언트와 캘린더 기능을 원하는 사용자",
+    "features": [
+     "이메일, 캘린더, 주소록을 하나의 앱에서 관리",
+     "웹 브라우저를 쓰지 않고 메모리를 적게 사용하는 빠른 속도",
+     "기기간 설정 동기화와 QR 코드로 간편한 기기 추가"
+    ],
+    "howToStart": [
+     "릴리스 페이지에서 기기에 맞는 버전을 내려받아 설치합니다.",
+     "사용 중인 이메일 계정이나 IMAP, CalDAV 등의 정보를 연결합니다.",
+     "동기화와 알림 설정을 완료하고 메일과 일정을 관리합니다."
+    ],
+    "praise": [
+     {
+      "text": "가볍고 빠른 이메일 클라이언트를 찾고 있었는데 프로젝트가 아주 좋습니다.",
+      "source": "GitHub 이슈 #7",
+      "url": "https://github.com/flectar/mail/issues/7",
+      "date": "2026-09-09",
+      "old": false
+     }
+    ],
+    "complaints": [
+     {
+      "text": "현재는 영어만 지원되는 것 같습니다.",
+      "source": "GitHub 이슈 #7",
+      "url": "https://github.com/flectar/mail/issues/7",
+      "date": "2026-09-09",
+      "old": false
+     }
+    ],
+    "cautions": [
+     {
+      "text": "윈도우에서 창을 최소화했다가 복원할 때 화면이 깨지는 현상이 있을 수 있습니다.",
+      "url": "https://github.com/flectar/mail/issues/33"
+     }
+    ],
+    "asOf": "2026-12-14",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [],
+   "cardTag": "v0.1.0-beta.1",
+   "score": 7.1191,
+   "safety": {
+    "vt": {
+     "malicious": 0,
+     "suspicious": 0,
+     "engines": 66,
+     "checkedAt": "2026-12-14",
+     "asset": "flectar-mail-0.1.0-beta.1-android-arm64.apk",
+     "sha256": "c4750878c9b43372391c61c6342cfb694c2265672604d541945e9ea9a48f7940"
+    },
+    "attested": true,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [
+     "구글 서비스 필요"
+    ],
+    "analyzedTag": "v0.1.0-beta.1",
+    "packageName": "com.flectar.mail",
+    "certSha256": "bcb5c36dd869edfb0c28905146375c1025928f49131c456b666008de5687c075"
+   }
+  },
+  {
    "repo": "emanuele-f/PCAPdroid",
    "name": "PCAPdroid",
    "owner": "emanuele-f",
    "avatarUrl": "https://avatars.githubusercontent.com/u/5488003?v=4",
-   "stars": 5447,
+   "stars": 5452,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -7045,7 +7605,7 @@
     "network-vpn"
    ],
    "cardTag": "v2.0.5",
-   "score": 7.1157,
+   "score": 7.1106,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7069,7 +7629,7 @@
    "name": "android",
    "owner": "nextcloud",
    "avatarUrl": "https://avatars.githubusercontent.com/u/19211038?v=4",
-   "stars": 5786,
+   "stars": 5787,
    "license": "GPL-2.0",
    "topics": [
     "android",
@@ -7154,7 +7714,7 @@
    },
    "themes": [],
    "cardTag": "35.1.0",
-   "score": 7.1145,
+   "score": 7.1091,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7174,115 +7734,11 @@
    }
   },
   {
-   "repo": "flectar/mail",
-   "name": "mail",
-   "owner": "flectar",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/92962995?v=4",
-   "stars": 4687,
-   "license": "AGPL-3.0",
-   "topics": [
-    "android",
-    "caldav",
-    "calendar",
-    "contacts",
-    "cross-platform",
-    "desktop-app",
-    "email",
-    "email-client",
-    "groupware",
-    "imap",
-    "ios",
-    "jmap",
-    "lightweight",
-    "linux",
-    "macos",
-    "mail-client",
-    "rust",
-    "slint",
-    "smtp",
-    "windows"
-   ],
-   "latestTag": "v0.1.0-beta.1",
-   "latestDate": "2026-12-03",
-   "apkCount": 1,
-   "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-   "summaryKo": "가볍고 빠르게 동작하는 오픈소스 이메일, 캘린더, 주소록 앱",
-   "screenshots": [
-    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1-inbox.png",
-    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2-message.png",
-    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3-calendar.png",
-    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4-contacts.png",
-    "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5-inbox-dark.png"
-   ],
-   "card": {
-    "oneLiner": "가볍고 빠르게 동작하는 오픈소스 이메일, 캘린더, 주소록 앱",
-    "forWhom": "가볍고 빠른 이메일 클라이언트와 캘린더 기능을 원하는 사용자",
-    "features": [
-     "이메일, 캘린더, 주소록을 하나의 앱에서 관리",
-     "웹 브라우저를 쓰지 않고 메모리를 적게 사용하는 빠른 속도",
-     "기기간 설정 동기화와 QR 코드로 간편한 기기 추가"
-    ],
-    "howToStart": [
-     "릴리스 페이지에서 기기에 맞는 버전을 내려받아 설치합니다.",
-     "사용 중인 이메일 계정이나 IMAP, CalDAV 등의 정보를 연결합니다.",
-     "동기화와 알림 설정을 완료하고 메일과 일정을 관리합니다."
-    ],
-    "praise": [
-     {
-      "text": "가볍고 빠른 이메일 클라이언트를 찾고 있었는데 프로젝트가 아주 좋습니다.",
-      "source": "GitHub 이슈 #7",
-      "url": "https://github.com/flectar/mail/issues/7",
-      "date": "2026-09-09",
-      "old": false
-     }
-    ],
-    "complaints": [
-     {
-      "text": "현재는 영어만 지원되는 것 같습니다.",
-      "source": "GitHub 이슈 #7",
-      "url": "https://github.com/flectar/mail/issues/7",
-      "date": "2026-09-09",
-      "old": false
-     }
-    ],
-    "cautions": [
-     {
-      "text": "윈도우에서 창을 최소화했다가 복원할 때 화면이 깨지는 현상이 있을 수 있습니다.",
-      "url": "https://github.com/flectar/mail/issues/33"
-     }
-    ],
-    "asOf": "2026-12-14",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [],
-   "cardTag": "v0.1.0-beta.1",
-   "score": 7.1052,
-   "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 66,
-     "checkedAt": "2026-12-14",
-     "asset": "flectar-mail-0.1.0-beta.1-android-arm64.apk",
-     "sha256": "c4750878c9b43372391c61c6342cfb694c2265672604d541945e9ea9a48f7940"
-    },
-    "attested": true,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [
-     "구글 서비스 필요"
-    ],
-    "analyzedTag": "v0.1.0-beta.1",
-    "packageName": "com.flectar.mail",
-    "certSha256": "bcb5c36dd869edfb0c28905146375c1025928f49131c456b666008de5687c075"
-   }
-  },
-  {
    "repo": "beemdevelopment/Aegis",
    "name": "Aegis",
    "owner": "beemdevelopment",
    "avatarUrl": "https://avatars.githubusercontent.com/u/47433933?v=4",
-   "stars": 13822,
+   "stars": 13828,
    "license": "GPL-3.0",
    "topics": [
     "2fa",
@@ -7360,7 +7816,7 @@
     "security-auth"
    ],
    "cardTag": "v3.4.3",
-   "score": 7.0927,
+   "score": 7.0874,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7384,7 +7840,7 @@
    "name": "saber",
    "owner": "saber-notes",
    "avatarUrl": "https://avatars.githubusercontent.com/u/148824533?v=4",
-   "stars": 5171,
+   "stars": 5174,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -7487,7 +7943,7 @@
     "notes-tasks"
    ],
    "cardTag": "v1.38.0",
-   "score": 7.0822,
+   "score": 7.0769,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7511,7 +7967,7 @@
    "name": "cicada",
    "owner": "wquguru",
    "avatarUrl": "https://avatars.githubusercontent.com/u/209866177?v=4",
-   "stars": 4633,
+   "stars": 4665,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -7595,7 +8051,7 @@
    },
    "themes": [],
    "cardTag": "v1.11.0",
-   "score": 7.0783,
+   "score": 7.0758,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7619,7 +8075,7 @@
    "name": "zhihu-plus-plus",
    "owner": "zly2006",
    "avatarUrl": "https://avatars.githubusercontent.com/u/66198935?v=4",
-   "stars": 4849,
+   "stars": 4864,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -7713,7 +8169,7 @@
     "privacy"
    ],
    "cardTag": "0.32.1",
-   "score": 7.0762,
+   "score": 7.072,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7737,7 +8193,7 @@
    "name": "Operit",
    "owner": "AAswordman",
    "avatarUrl": "https://avatars.githubusercontent.com/u/66207760?v=4",
-   "stars": 10214,
+   "stars": 10226,
    "license": "LGPL-3.0",
    "topics": [
     "agent",
@@ -7833,7 +8289,7 @@
    },
    "themes": [],
    "cardTag": "v1.12.2",
-   "score": 7.027,
+   "score": 7.0221,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7857,7 +8313,7 @@
    "name": "nextplayer",
    "owner": "anilbeesetti",
    "avatarUrl": "https://avatars.githubusercontent.com/u/66936649?v=4",
-   "stars": 4917,
+   "stars": 4919,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -7939,7 +8395,7 @@
     "ad-free-media"
    ],
    "cardTag": "v0.21.0",
-   "score": 7.0219,
+   "score": 7.0166,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -7963,7 +8419,7 @@
    "name": "MaterialFiles",
    "owner": "zhanghai",
    "avatarUrl": "https://avatars.githubusercontent.com/u/4469895?v=4",
-   "stars": 9774,
+   "stars": 9782,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -8031,7 +8487,7 @@
     "files-photos"
    ],
    "cardTag": "v1.7.5",
-   "score": 7.0189,
+   "score": 7.0138,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8055,7 +8511,7 @@
    "name": "orbot-android",
    "owner": "guardianproject",
    "avatarUrl": "https://avatars.githubusercontent.com/u/218109?v=4",
-   "stars": 3793,
+   "stars": 3794,
    "license": "NOASSERTION",
    "topics": [
     "anonymity",
@@ -8141,7 +8597,7 @@
     "privacy"
    ],
    "cardTag": "17.9.9-RC-2-tor-0.4.9.18.1",
-   "score": 7.0188,
+   "score": 7.0135,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8167,7 +8623,7 @@
    "name": "Neo-Backup",
    "owner": "NeoApplications",
    "avatarUrl": "https://avatars.githubusercontent.com/u/101910870?v=4",
-   "stars": 3978,
+   "stars": 3979,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -8259,7 +8715,7 @@
     "phone-tools"
    ],
    "cardTag": "8.4.0-1",
-   "score": 7.0011,
+   "score": 6.9958,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8283,7 +8739,7 @@
    "name": "HeliBoard",
    "owner": "HeliBorg",
    "avatarUrl": "https://avatars.githubusercontent.com/u/266185849?v=4",
-   "stars": 6824,
+   "stars": 6829,
    "license": "GPL-3.0",
    "topics": [],
    "latestTag": "v4.2",
@@ -8370,7 +8826,7 @@
     "keyboards"
    ],
    "cardTag": "v4.2",
-   "score": 6.9834,
+   "score": 6.9783,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8394,7 +8850,7 @@
    "name": "LibreTube",
    "owner": "libre-tube",
    "avatarUrl": "https://avatars.githubusercontent.com/u/96022078?v=4",
-   "stars": 13181,
+   "stars": 13184,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -8488,7 +8944,7 @@
     "privacy"
    ],
    "cardTag": "v32.1",
-   "score": 6.9789,
+   "score": 6.9735,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8512,7 +8968,7 @@
    "name": "Gallery",
    "owner": "FossifyOrg",
    "avatarUrl": "https://avatars.githubusercontent.com/u/152776864?v=4",
-   "stars": 4021,
+   "stars": 4028,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -8591,7 +9047,7 @@
     "files-photos"
    ],
    "cardTag": "1.14.3",
-   "score": 6.9729,
+   "score": 6.9682,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8615,7 +9071,7 @@
    "name": "trime",
    "owner": "osfans",
    "avatarUrl": "https://avatars.githubusercontent.com/u/7677088?v=4",
-   "stars": 4883,
+   "stars": 4886,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -8705,7 +9161,7 @@
     "keyboards"
    ],
    "cardTag": "v3.3.13",
-   "score": 6.9477,
+   "score": 6.9425,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8729,7 +9185,7 @@
    "name": "rethink-app",
    "owner": "celzero",
    "avatarUrl": "https://avatars.githubusercontent.com/u/68689239?v=4",
-   "stars": 6134,
+   "stars": 6139,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -8825,7 +9281,7 @@
     "network-vpn"
    ],
    "cardTag": "v0.5.8",
-   "score": 6.9426,
+   "score": 6.9375,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8851,7 +9307,7 @@
    "name": "AppManager",
    "owner": "MuntashirAkon",
    "avatarUrl": "https://avatars.githubusercontent.com/u/8176128?v=4",
-   "stars": 9948,
+   "stars": 9956,
    "license": "NOASSERTION",
    "topics": [
     "adb",
@@ -8932,7 +9388,7 @@
     "phone-tools"
    ],
    "cardTag": "v4.1.1",
-   "score": 6.9389,
+   "score": 6.9337,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -8956,7 +9412,7 @@
    "name": "app",
    "owner": "stratumauth",
    "avatarUrl": "https://avatars.githubusercontent.com/u/184630489?v=4",
-   "stars": 4684,
+   "stars": 4686,
    "license": "GPL-3.0",
    "topics": [
     "2fa",
@@ -9053,7 +9509,7 @@
     "security-auth"
    ],
    "cardTag": "v1.7.0",
-   "score": 6.9296,
+   "score": 6.9243,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9077,7 +9533,7 @@
    "name": "openScale",
    "owner": "oliexdev",
    "avatarUrl": "https://avatars.githubusercontent.com/u/10166185?v=4",
-   "stars": 2734,
+   "stars": 2738,
    "license": "GPL-3.0",
    "topics": [],
    "latestTag": "v3.1.5",
@@ -9145,7 +9601,7 @@
     "health-fitness"
    ],
    "cardTag": "v3.1.5",
-   "score": 6.9205,
+   "score": 6.9157,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9246,7 +9702,7 @@
     "downloaders"
    ],
    "cardTag": "v0.55.2",
-   "score": 6.9062,
+   "score": 6.9007,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9270,7 +9726,7 @@
    "name": "KernelSU-Next",
    "owner": "KernelSU-Next",
    "avatarUrl": "https://avatars.githubusercontent.com/u/196533758?v=4",
-   "stars": 5204,
+   "stars": 5210,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -9342,7 +9798,7 @@
     "phone-tools"
    ],
    "cardTag": "v3.4.2",
-   "score": 6.8712,
+   "score": 6.8662,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9450,7 +9906,7 @@
     "keyboards"
    ],
    "cardTag": "2.2.1",
-   "score": 6.8527,
+   "score": 6.8472,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9474,7 +9930,7 @@
    "name": "ComposeCookBook",
    "owner": "Gurupreet",
    "avatarUrl": "https://avatars.githubusercontent.com/u/4903762?v=4",
-   "stars": 6898,
+   "stars": 6899,
    "license": "MIT",
    "topics": [
     "android",
@@ -9550,7 +10006,7 @@
    },
    "themes": [],
    "cardTag": "2.0.0",
-   "score": 6.8402,
+   "score": 6.8347,
    "safety": {
     "vt": null,
     "attested": false,
@@ -9567,7 +10023,7 @@
    "name": "Hail",
    "owner": "aistra0528",
    "avatarUrl": "https://avatars.githubusercontent.com/u/55940744?v=4",
-   "stars": 7776,
+   "stars": 7780,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -9663,7 +10119,7 @@
     "privacy"
    ],
    "cardTag": "v1.11.0",
-   "score": 6.7826,
+   "score": 6.7773,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9687,7 +10143,7 @@
    "name": "vcmi",
    "owner": "vcmi",
    "avatarUrl": "https://avatars.githubusercontent.com/u/2861395?v=4",
-   "stars": 6093,
+   "stars": 6095,
    "license": "GPL-2.0",
    "topics": [
     "android",
@@ -9760,7 +10216,7 @@
    },
    "themes": [],
    "cardTag": "1.7.5",
-   "score": 6.6164,
+   "score": 6.6111,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9784,7 +10240,7 @@
    "name": "v2rayNG",
    "owner": "2dust",
    "avatarUrl": "https://avatars.githubusercontent.com/u/31833384?v=4",
-   "stars": 67782,
+   "stars": 67828,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -9862,7 +10318,7 @@
     "privacy"
    ],
    "cardTag": "2.3.15",
-   "score": 6.59,
+   "score": 6.5848,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -9978,7 +10434,7 @@
    },
    "themes": [],
    "cardTag": "v5.6.0",
-   "score": 6.581,
+   "score": 6.5756,
    "safety": {
     "vt": null,
     "attested": false,
@@ -9995,7 +10451,7 @@
    "name": "material-components-android",
    "owner": "material-components",
    "avatarUrl": "https://avatars.githubusercontent.com/u/19478152?v=4",
-   "stars": 17511,
+   "stars": 17512,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -10056,7 +10512,7 @@
    },
    "themes": [],
    "cardTag": "1.14.0",
-   "score": 6.5598,
+   "score": 6.5543,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -10163,7 +10619,7 @@
    },
    "themes": [],
    "cardTag": "v7.0.3",
-   "score": 6.5567,
+   "score": 6.5512,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -10187,7 +10643,7 @@
    "name": "Hide-My-Applist",
    "owner": "Dr-TSNG",
    "avatarUrl": "https://avatars.githubusercontent.com/u/52071314?v=4",
-   "stars": 5757,
+   "stars": 5760,
    "license": null,
    "topics": [
     "android",
@@ -10275,7 +10731,7 @@
     "phone-tools"
    ],
    "cardTag": "v3.8.3",
-   "score": 6.5151,
+   "score": 6.5098,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -10382,7 +10838,7 @@
     "keyboards"
    ],
    "cardTag": "0.1.3",
-   "score": 6.5022,
+   "score": 6.4968,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -10488,7 +10944,7 @@
     "keyboards"
    ],
    "cardTag": "1.13-r2",
-   "score": 6.4951,
+   "score": 6.4897,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -10510,74 +10966,11 @@
    }
   },
   {
-   "repo": "ente/ente",
-   "name": "ente",
-   "owner": "ente",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/64603161?v=4",
-   "stars": 31091,
-   "license": "AGPL-3.0",
-   "topics": [
-    "2fa",
-    "android",
-    "authy",
-    "e2ee",
-    "encryption",
-    "end-to-end-encryption",
-    "flutter",
-    "golang",
-    "google-photos",
-    "google-photos-alternative",
-    "ios",
-    "opensource",
-    "photos",
-    "privacy",
-    "privacy-tools",
-    "typescript",
-    "zero-knowledge"
-   ],
-   "latestTag": "photos-v1.3.72",
-   "latestDate": "2026-12-14",
-   "apkCount": 1,
-   "description": "💚 End-to-end encrypted cloud for everything.",
-   "summaryKo": "모든 데이터를 위한 종단간 암호화 클라우드, ente",
-   "summarySrc": "💚 End-to-end encrypted cloud for everything.",
-   "notesKo": {
-    "tag": "photos-v1.3.72",
-    "lines": [
-     "지도 디자인을 개편하고 안드로이드와 iOS에서 동영상 PiP를 추가했습니다.",
-     "공유 및 기타 흐름에 양자 후암호화를 추가했습니다.",
-     "안드로이드 11 이상에서 장치 공간 확보 기능을 훨씬 더 빠르게 만들었습니다."
-    ]
-   },
-   "screenshots": [],
-   "card": null,
-   "themes": [],
-   "cardTag": null,
-   "score": 6.4872,
-   "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 61,
-     "checkedAt": "2026-12-15",
-     "asset": "ente-photos-v1.3.72.apk",
-     "sha256": "cbf51cac788bb313249029ee9ed4bd282673cc2013c5dc83d94235ba57436696"
-    },
-    "attested": true,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": null,
-    "failedTag": "photos-v1.3.72",
-    "failedAt": "2026-12-15"
-   }
-  },
-  {
    "repo": "quillpad/quillpad",
    "name": "quillpad",
    "owner": "quillpad",
    "avatarUrl": "https://avatars.githubusercontent.com/u/118094128?v=4",
-   "stars": 1438,
+   "stars": 1437,
    "license": "GPL-3.0",
    "topics": [
     "evernote",
@@ -10664,7 +11057,7 @@
     "notes-tasks"
    ],
    "cardTag": "v1.5.16",
-   "score": 6.4718,
+   "score": 6.466,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -10693,7 +11086,7 @@
    "name": "FlyingCarpet",
    "owner": "spieglt",
    "avatarUrl": "https://avatars.githubusercontent.com/u/22626146?v=4",
-   "stars": 5414,
+   "stars": 5413,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -10792,7 +11185,7 @@
    },
    "themes": [],
    "cardTag": "v10.0.0",
-   "score": 6.4555,
+   "score": 6.45,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -10816,7 +11209,7 @@
    "name": "tiny_container",
    "owner": "Cateners",
    "avatarUrl": "https://avatars.githubusercontent.com/u/58554009?v=4",
-   "stars": 4497,
+   "stars": 4498,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -10906,7 +11299,7 @@
    },
    "themes": [],
    "cardTag": "v4.2.2",
-   "score": 6.4516,
+   "score": 6.4463,
    "safety": {
     "vt": null,
     "attested": false,
@@ -10923,7 +11316,7 @@
    "name": "Auxio",
    "owner": "OxygenCobalt",
    "avatarUrl": "https://avatars.githubusercontent.com/u/65370175?v=4",
-   "stars": 4590,
+   "stars": 4592,
    "license": "GPL-3.0",
    "topics": [
     "album",
@@ -11009,7 +11402,7 @@
     "ad-free-media"
    ],
    "cardTag": "v4.1.5",
-   "score": 6.4331,
+   "score": 6.4278,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -11033,7 +11426,7 @@
    "name": "NetGuard",
    "owner": "M66B",
    "avatarUrl": "https://avatars.githubusercontent.com/u/259573?v=4",
-   "stars": 4083,
+   "stars": 4085,
    "license": "GPL-3.0",
    "topics": [],
    "latestTag": "2.337",
@@ -11115,7 +11508,7 @@
     "network-vpn"
    ],
    "cardTag": "2.337",
-   "score": 6.3659,
+   "score": 6.3606,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -11141,7 +11534,7 @@
    "name": "XXPermissions",
    "owner": "getActivity",
    "avatarUrl": "https://avatars.githubusercontent.com/u/28616817?v=4",
-   "stars": 6814,
+   "stars": 6812,
    "license": "Apache-2.0",
    "topics": [
     "andpermission",
@@ -11221,7 +11614,7 @@
    },
    "themes": [],
    "cardTag": "28.3",
-   "score": 6.3636,
+   "score": 6.358,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -11241,101 +11634,11 @@
    }
   },
   {
-   "repo": "tiann/KernelSU",
-   "name": "KernelSU",
-   "owner": "tiann",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4",
-   "stars": 22047,
-   "license": "GPL-3.0",
-   "topics": [
-    "android",
-    "kernel",
-    "kernelsu",
-    "root",
-    "su"
-   ],
-   "latestTag": "v3.3.2",
-   "latestDate": "2026-12-12",
-   "apkCount": 1,
-   "description": "A Kernel based root solution for Android",
-   "summaryKo": "안드로이드 기기에서 커널 수준으로 권한을 관리하는 도구입니다.",
-   "notesKo": {
-    "tag": "v3.3.2",
-    "lines": [
-     "모듈 스토어에서 일회성 스크립트 실행을 지원합니다.",
-     "모듈의 핫 인스톨 기능을 지원합니다.",
-     "SELinux 정책 로드 전에 실행되는 모듈 사전 초기화를 추가했습니다."
-    ]
-   },
-   "screenshots": [],
-   "card": {
-    "oneLiner": "안드로이드 기기에서 커널 수준으로 권한을 관리하는 도구입니다.",
-    "forWhom": "안드로이드 시스템 권한 관리와 모듈 사용이 필요한 사용자",
-    "features": [
-     "커널 기반의 슈퍼유저(su) 및 권한 관리",
-     "시스템 변형을 위한 모듈 시스템 지원",
-     "앱 프로필을 통한 권한 제어"
-    ],
-    "howToStart": [
-     "공식 웹사이트 및 안내서에서 설치 방법을 확인합니다.",
-     "지원되는 기기 및 커널 환경에 맞게 설치를 진행합니다.",
-     "관리자 앱을 통해 필요한 기능을 설정합니다."
-    ],
-    "praise": [],
-    "complaints": [
-     {
-      "text": "잠금 해제 상태에서 업데이트 시 기기가 벽돌이 될 수 있다는 문제가 있습니다.",
-      "source": "GitHub 이슈 #3756",
-      "url": "https://github.com/tiann/KernelSU/issues/3756",
-      "date": "2026-09-24",
-      "old": false
-     },
-     {
-      "text": "일부 터미널 앱이나 ADB 셸에서 su 명령어를 직접 실행하기 어려운 경우가 있습니다.",
-      "source": "GitHub 이슈 #2647",
-      "url": "https://github.com/tiann/KernelSU/issues/2647",
-      "date": "2025-06-21",
-      "old": false
-     }
-    ],
-    "cautions": [
-     {
-      "text": "최신 커널 버전에서는 x86_64 기기에서 오류가 발생할 수 있습니다.",
-      "url": "https://github.com/tiann/KernelSU#readme"
-     }
-    ],
-    "asOf": "2026-12-13",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [
-    "phone-tools"
-   ],
-   "cardTag": "v3.3.2",
-   "score": 6.3269,
-   "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 67,
-     "checkedAt": "2026-12-13",
-     "asset": "KernelSU_v3.3.2_32767-release.apk",
-     "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790"
-    },
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "v3.3.2",
-    "packageName": "me.weishu.kernelsu",
-    "certSha256": "c371061b19d8c7d7d6133c6a9bafe198fa944e50c1b31c9d8daa8d7f1fc2d2d6"
-   }
-  },
-  {
    "repo": "termux/termux-app",
    "name": "termux-app",
    "owner": "termux",
    "avatarUrl": "https://avatars.githubusercontent.com/u/8104776?v=4",
-   "stars": 67099,
+   "stars": 67165,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -11413,7 +11716,7 @@
    },
    "themes": [],
    "cardTag": "v0.118.3",
-   "score": 6.3267,
+   "score": 6.3271,
    "safety": {
     "vt": null,
     "attested": false,
@@ -11426,11 +11729,101 @@
    }
   },
   {
+   "repo": "tiann/KernelSU",
+   "name": "KernelSU",
+   "owner": "tiann",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4",
+   "stars": 22075,
+   "license": "GPL-3.0",
+   "topics": [
+    "android",
+    "kernel",
+    "kernelsu",
+    "root",
+    "su"
+   ],
+   "latestTag": "v3.3.2",
+   "latestDate": "2026-12-12",
+   "apkCount": 1,
+   "description": "A Kernel based root solution for Android",
+   "summaryKo": "안드로이드 기기에서 커널 수준으로 권한을 관리하는 도구입니다.",
+   "notesKo": {
+    "tag": "v3.3.2",
+    "lines": [
+     "모듈 스토어에서 일회성 스크립트 실행을 지원합니다.",
+     "모듈의 핫 인스톨 기능을 지원합니다.",
+     "SELinux 정책 로드 전에 실행되는 모듈 사전 초기화를 추가했습니다."
+    ]
+   },
+   "screenshots": [],
+   "card": {
+    "oneLiner": "안드로이드 기기에서 커널 수준으로 권한을 관리하는 도구입니다.",
+    "forWhom": "안드로이드 시스템 권한 관리와 모듈 사용이 필요한 사용자",
+    "features": [
+     "커널 기반의 슈퍼유저(su) 및 권한 관리",
+     "시스템 변형을 위한 모듈 시스템 지원",
+     "앱 프로필을 통한 권한 제어"
+    ],
+    "howToStart": [
+     "공식 웹사이트 및 안내서에서 설치 방법을 확인합니다.",
+     "지원되는 기기 및 커널 환경에 맞게 설치를 진행합니다.",
+     "관리자 앱을 통해 필요한 기능을 설정합니다."
+    ],
+    "praise": [],
+    "complaints": [
+     {
+      "text": "잠금 해제 상태에서 업데이트 시 기기가 벽돌이 될 수 있다는 문제가 있습니다.",
+      "source": "GitHub 이슈 #3756",
+      "url": "https://github.com/tiann/KernelSU/issues/3756",
+      "date": "2026-09-24",
+      "old": false
+     },
+     {
+      "text": "일부 터미널 앱이나 ADB 셸에서 su 명령어를 직접 실행하기 어려운 경우가 있습니다.",
+      "source": "GitHub 이슈 #2647",
+      "url": "https://github.com/tiann/KernelSU/issues/2647",
+      "date": "2025-06-21",
+      "old": false
+     }
+    ],
+    "cautions": [
+     {
+      "text": "최신 커널 버전에서는 x86_64 기기에서 오류가 발생할 수 있습니다.",
+      "url": "https://github.com/tiann/KernelSU#readme"
+     }
+    ],
+    "asOf": "2026-12-13",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [
+    "phone-tools"
+   ],
+   "cardTag": "v3.3.2",
+   "score": 6.322,
+   "safety": {
+    "vt": {
+     "malicious": 0,
+     "suspicious": 0,
+     "engines": 67,
+     "checkedAt": "2026-12-13",
+     "asset": "KernelSU_v3.3.2_32767-release.apk",
+     "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790"
+    },
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": "v3.3.2",
+    "packageName": "me.weishu.kernelsu",
+    "certSha256": "c371061b19d8c7d7d6133c6a9bafe198fa944e50c1b31c9d8daa8d7f1fc2d2d6"
+   }
+  },
+  {
    "repo": "ReadYouApp/ReadYou",
    "name": "ReadYou",
    "owner": "ReadYouApp",
    "avatarUrl": "https://avatars.githubusercontent.com/u/221981456?v=4",
-   "stars": 7789,
+   "stars": 7791,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -11508,7 +11901,7 @@
     "reading-news"
    ],
    "cardTag": "0.16.2",
-   "score": 6.323,
+   "score": 6.3177,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -11528,128 +11921,11 @@
    }
   },
   {
-   "repo": "fumiama/copymanga",
-   "name": "copymanga",
-   "owner": "fumiama",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/41315874?v=4",
-   "stars": 4440,
-   "license": "GPL-3.0",
-   "topics": [
-    "android",
-    "android-app",
-    "android-application",
-    "android-studio",
-    "copymanga",
-    "kotlin",
-    "kotlin-android",
-    "manga",
-    "manga-api",
-    "manga-downloader",
-    "manga-reader",
-    "mangareader",
-    "material-design",
-    "material-ui"
-   ],
-   "latestTag": "web1.6.0",
-   "latestDate": "2026-07-15",
-   "apkCount": 1,
-   "description": "拷贝漫画的第三方APP，仅提供基础功能，更多丰富功能请移步官方版本",
-   "summaryKo": "안드로이드에서 만화를 보고 다운로드하는 가벼운 앱",
-   "screenshots": [
-    "https://raw.githubusercontent.com/fumiama/copymanga/main/fastlane/metadata/android/en-US/images/phoneScreenshots/1.png",
-    "https://raw.githubusercontent.com/fumiama/copymanga/main/fastlane/metadata/android/en-US/images/phoneScreenshots/2.png",
-    "https://raw.githubusercontent.com/fumiama/copymanga/main/fastlane/metadata/android/en-US/images/phoneScreenshots/3.png",
-    "https://raw.githubusercontent.com/fumiama/copymanga/main/fastlane/metadata/android/en-US/images/phoneScreenshots/4.png",
-    "https://raw.githubusercontent.com/fumiama/copymanga/main/fastlane/metadata/android/en-US/images/phoneScreenshots/5.png",
-    "https://raw.githubusercontent.com/fumiama/copymanga/main/fastlane/metadata/android/en-US/images/phoneScreenshots/6.png"
-   ],
-   "card": {
-    "oneLiner": "안드로이드에서 만화를 보고 다운로드하는 가벼운 앱",
-    "forWhom": "스마트폰으로 만화를 편하게 보고 싶은 사람",
-    "features": [
-     "홈화면, 분류, 순위 등 다양한 만화 탐색 기능",
-     "로컬과 클라우드에 이어보기 기록 저장",
-     "마음에 드는 만화 다운로드 및 관리 기능"
-    ],
-    "howToStart": [
-     "앱을 설치하고 실행합니다.",
-     "원하는 만화를 검색하거나 목록에서 선택합니다.",
-     "회차를 선택하여 바로 읽거나 다운로드합니다."
-    ],
-    "praise": [
-     {
-      "text": "일부 기종에서 화면 상단바와 내용이 겹쳐서 불편하다는 의견이 있습니다.",
-      "source": "GitHub 이슈 #192",
-      "url": "https://github.com/fumiama/copymanga/issues/192",
-      "date": "2025-12-12",
-      "old": false
-     },
-     {
-      "text": "만화 각 화나 전체의 댓글을 볼 수 있는 기능이 있으면 좋겠다는 의견이 있습니다.",
-      "source": "GitHub 이슈 #45",
-      "url": "https://github.com/fumiama/copymanga/issues/45",
-      "date": "2024-01-21",
-      "old": true
-     }
-    ],
-    "complaints": [
-     {
-      "text": "일부 기종에서 상단바와 페이지가 겹쳐서 버튼을 누르기 어렵다는 의견이 있습니다.",
-      "source": "GitHub 이슈 #173",
-      "url": "https://github.com/fumiama/copymanga/issues/173",
-      "date": "2025-07-17",
-      "old": false
-     },
-     {
-      "text": "다운로드한 만화 목록에서도 읽은 기록을 표시해 주었으면 하는 아쉬움이 있습니다.",
-      "source": "GitHub 이슈 #46",
-      "url": "https://github.com/fumiama/copymanga/issues/46",
-      "date": "2024-01-26",
-      "old": true
-     }
-    ],
-    "cautions": [
-     {
-      "text": "다운로드 기능은 환경에 따라 속도가 느리거나 오류가 날 수 있습니다.",
-      "url": "https://github.com/fumiama/copymanga#readme"
-     },
-     {
-      "text": "네트워크 오류가 발생할 때 해외 회선 사용이나 설정 변경이 필요할 수 있습니다.",
-      "url": "https://github.com/fumiama/copymanga/issues/147"
-     }
-    ],
-    "asOf": "2026-12-15",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [
-    "reading-news"
-   ],
-   "cardTag": "web1.6.0",
-   "score": 6.3091,
-   "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 61,
-     "checkedAt": "2026-11-17",
-     "asset": "CopyMangaWeb_1.6.0.apk",
-     "sha256": "19ff5cd46a80c04dd27a472ad4b3c7c971c68484a210e1b43c43ec1cc476ff66"
-    },
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "web1.6.0",
-    "packageName": "top.fumiama.copymangaweb",
-    "certSha256": "601ee0e0de0c0977dd7223fd752fd09e007b5baef1f62c9be54edc9bc3ccada7"
-   }
-  },
-  {
    "repo": "VREMSoftwareDevelopment/WiFiAnalyzer",
    "name": "WiFiAnalyzer",
    "owner": "VREMSoftwareDevelopment",
    "avatarUrl": "https://avatars.githubusercontent.com/u/6217364?v=4",
-   "stars": 5179,
+   "stars": 5185,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -11736,7 +12012,7 @@
     "phone-tools"
    ],
    "cardTag": "V3.3.1-F-DROID",
-   "score": 6.2993,
+   "score": 6.2943,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -11760,7 +12036,7 @@
    "name": "gsy_github_app_flutter",
    "owner": "CarGuo",
    "avatarUrl": "https://avatars.githubusercontent.com/u/10770362?v=4",
-   "stars": 15518,
+   "stars": 15519,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -11776,17 +12052,16 @@
     "ios",
     "mobile-app"
    ],
-   "latestTag": "8.2.0",
+   "latestTag": "8.2.1",
    "latestDate": "2026-12-15",
    "apkCount": 1,
    "description": "Flutter 超完整的开源项目，功能丰富，适合学习和日常使用。GSYGithubApp 系列的优势：我们目前已经拥有 Flutter、Weex、ReactNative、Kotlin View、Kotlin Jetpack Compose ，Compose MultiPlatform，Harmony ArkUI 七个版本，功能齐全，项目框架内技术涉及面广，完成度高，持续维护，配套文章，适合全面学习，对比参考。",
-   "summaryKo": "크로스플랫폼으로 개발된 오픈소스 깃허브 클라이언트 앱",
+   "summaryKo": "개인 깃허브 관리를 돕는 크로스플랫폼 오픈소스 클라이언트",
    "notesKo": {
-    "tag": "8.2.0",
+    "tag": "8.2.1",
     "lines": [
-     "Flutter 3.50.3 및 Dart 3.14.3으로 업그레이드했습니다.",
-     "접이식 화면과 태블릿에서 좌우 분할을 지원합니다.",
-     "저장소 讨论区에서 새 讨论과 답변을 지원합니다."
+     "알림 및 이슈 목록 로딩 및 페이징 관련 오류를 수정했습니다.",
+     "이슈 본인 글만 수정 가능하도록 권한이 조정되었습니다."
     ]
    },
    "screenshots": [
@@ -11796,149 +12071,43 @@
     "https://raw.githubusercontent.com/CarGuo/gsy_github_app_flutter/master/fastlane/metadata/android/en-US/images/phoneScreenshots/04.jpg"
    ],
    "card": {
-    "oneLiner": "크로스플랫폼으로 개발된 오픈소스 깃허브 클라이언트 앱",
-    "forWhom": "깃허브를 자주 사용하고 관리하고 싶은 사용자",
+    "oneLiner": "개인 깃허브 관리를 돕는 크로스플랫폼 오픈소스 클라이언트",
+    "forWhom": "깃허브 계정을 자주 관리하고 확인하는 사용자",
     "features": [
-     "다양한 상태 관리 및 UI 컨트롤 사용",
-     "네트워크 및 데이터베이스 연동 기능",
-     "테마 변경 및 다국어 지원"
+     "다양한 상태 관리 및 UI 패턴 적용",
+     "알림 및 이슈 목록 확인과 관리 기능",
+     "개인 깃허브 저장소와 정보 관리 지원"
     ],
     "howToStart": [
-     "플러터 개발 환경을 설정합니다.",
-     "코드를 내려받고 패키지를 설치합니다.",
-     "설정 파일에 깃허브 클라이언트 정보를 입력합니다."
+     "플러터 개발 환경을 설정하고 코드를 내려받습니다.",
+     "깃허브에서 클라이언트 아이디와 비밀번호를 발급받습니다.",
+     "설정 파일에 정보를 입력하고 앱을 실행합니다."
     ],
     "praise": [],
-    "complaints": [
-     {
-      "text": "네트워크 환경에 따라 연결이 거부되거나 요청에 실패할 수 있습니다.",
-      "source": "GitHub 이슈 #643",
-      "url": "https://github.com/CarGuo/gsy_github_app_flutter/issues/643",
-      "date": "2020-02-23",
-      "old": true
-     }
-    ],
-    "cautions": [
-     {
-      "text": "실행하기 전에 깃허브에서 클라이언트 정보를 직접 신청하여 설정해야 합니다.",
-      "url": "https://github.com/CarGuo/gsy_github_app_flutter#readme"
-     }
-    ],
-    "asOf": "2026-11-17",
+    "complaints": [],
+    "cautions": [],
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
    "themes": [],
-   "cardTag": "8.1.1",
-   "score": 6.1909,
-   "safety": {
-    "vt": null,
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "8.2.0",
-    "packageName": "com.shuyu.gsygithub.gsygithubappflutter",
-    "certSha256": "374ef6e428ebe4b908a072833e681adc9784d87559824ce3efdb14ed77cc4962"
-   }
-  },
-  {
-   "repo": "CarGuo/GSYVideoPlayer",
-   "name": "GSYVideoPlayer",
-   "owner": "CarGuo",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/10770362?v=4",
-   "stars": 21535,
-   "license": "Apache-2.0",
-   "topics": [
-    "16k",
-    "android",
-    "exoplayer",
-    "ffmpeg",
-    "gsy",
-    "ijkplayer",
-    "player",
-    "ssl",
-    "video",
-    "videocache"
-   ],
-   "latestTag": "v14.1.0",
-   "latestDate": "2026-11-11",
-   "apkCount": 1,
-   "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-",
-   "summaryKo": "안드로이드 앱을 위한 다양한 기능의 다목적 동영상 플레이어",
-   "notesKo": {
-    "tag": "v14.1.0",
-    "lines": [
-     "Compose에서 Host 설정과 동일한 배속 스냅샷을 사용하도록 수정했습니다.",
-     "공유 Java 코어에서 버퍼링 알림이 일시정지/재개 의도를 덮어쓰는 문제를 수정했습니다.",
-     "ARM64, ARMv7, x86_64의 IJK ABI 패키지를 일괄 업데이트했습니다."
-    ]
-   },
-   "screenshots": [
-    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/StructureChart2.jpg",
-    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/StructureChart3.jpg",
-    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p1.png",
-    "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/HEAD/img/p4.png"
-   ],
-   "card": {
-    "oneLiner": "안드로이드 앱을 위한 다양한 기능의 다목적 동영상 플레이어",
-    "forWhom": "안드로이드 앱 개발에서 맞춤형 동영상 플레이어를 구현하려는 개발자",
-    "features": [
-     "IJKPlayer와 Media3 등 여러 재생 핵심 엔진 지원",
-     "캐시, 필터, 회전, 배속 등 다양한 재생 기능 제공",
-     "목록 연속 재생과 소형 창 화면 재생 기능 지원"
-    ],
-    "howToStart": [
-     "깃허브 저장소나 MavenCentral에서 프로젝트에 맞는 의존성을 추가합니다.",
-     "원하는 재생 엔진과 ABI 모듈을 선택하여 설정합니다.",
-     "제공되는 데모와 문서를 참고하여 앱에 플레이어를 구현합니다."
-    ],
-    "praise": [],
-    "complaints": [
-     {
-      "text": "일부 기기나 안드로이드 TV에서 메모리 부족으로 앱이 멈추거나 꺼지는 현상이 있음",
-      "source": "GitHub 이슈 #1757",
-      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757",
-      "date": "2019-01-13",
-      "old": true
-     },
-     {
-      "text": "특정 동영상 형식을 재생할 때 화면이 까맣게 나오거나 로딩 상태가 멈추는 문제가 있음",
-      "source": "GitHub 이슈 #1757",
-      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/1757",
-      "date": "2019-01-13",
-      "old": true
-     }
-    ],
-    "cautions": [
-     {
-      "text": "동영상 코덱이나 기기 환경에 따라 재생 오류가 발생할 수 있으니 테스트가 필요합니다.",
-      "url": "https://github.com/CarGuo/GSYVideoPlayer/issues/4053"
-     }
-    ],
-    "asOf": "2026-11-17",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [],
-   "cardTag": "v14.1.0",
-   "score": 6.1469,
+   "cardTag": "8.2.1",
+   "score": 6.1854,
    "safety": {
     "vt": {
      "malicious": 0,
      "suspicious": 0,
      "engines": 66,
-     "checkedAt": "2026-12-08",
+     "checkedAt": "2026-12-16",
      "asset": "app-release.apk",
-     "sha256": "d52e0f29e76d0e253016901cc76f5715365f01d1575fd422057979b9524f7367"
+     "sha256": "8ccffdb0645c82d188778dc704439315c4572e306435da9e523e999503fca591"
     },
     "attested": false,
     "attestedChecked": true,
     "trackers": [],
-    "antiFeatures": [
-     "구글 서비스 필요"
-    ],
-    "analyzedTag": "v14.1.0",
-    "packageName": "com.example.gsyvideoplayer",
-    "certSha256": "d1be282ffb6255b432f9597cb5eedf249b9ad6ac7b569ae68d4abc74359a083d"
+    "antiFeatures": [],
+    "analyzedTag": "8.2.1",
+    "packageName": "com.shuyu.gsygithub.gsygithubappflutter",
+    "certSha256": "374ef6e428ebe4b908a072833e681adc9784d87559824ce3efdb14ed77cc4962"
    }
   },
   {
@@ -11946,7 +12115,7 @@
    "name": "iDroid",
    "owner": "tiann",
    "avatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4",
-   "stars": 13659,
+   "stars": 14278,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -12013,7 +12182,7 @@
    },
    "themes": [],
    "cardTag": "v0.9",
-   "score": 6.1355,
+   "score": 6.1492,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -12037,7 +12206,7 @@
    "name": "pixez-flutter",
    "owner": "Notsfsssf",
    "avatarUrl": "https://avatars.githubusercontent.com/u/16934707?v=4",
-   "stars": 13708,
+   "stars": 13711,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -12108,7 +12277,7 @@
    },
    "themes": [],
    "cardTag": "0.9.115",
-   "score": 6.126,
+   "score": 6.1207,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -12134,7 +12303,7 @@
    "name": "Shizuku",
    "owner": "RikkaApps",
    "avatarUrl": "https://avatars.githubusercontent.com/u/31959043?v=4",
-   "stars": 36753,
+   "stars": 36847,
    "license": "Apache-2.0",
    "topics": [],
    "latestTag": "v13.6.0",
@@ -12216,7 +12385,7 @@
     "phone-tools"
    ],
    "cardTag": "v13.6.0",
-   "score": 6.0653,
+   "score": 6.0664,
    "safety": {
     "vt": null,
     "attested": false,
@@ -12309,7 +12478,7 @@
     "notes-tasks"
    ],
    "cardTag": "35.0.0",
-   "score": 6.0553,
+   "score": 6.0498,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -12333,7 +12502,7 @@
    "name": "Seal",
    "owner": "JunkFood02",
    "avatarUrl": "https://avatars.githubusercontent.com/u/69683722?v=4",
-   "stars": 31653,
+   "stars": 31674,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -12430,7 +12599,7 @@
     "downloaders"
    ],
    "cardTag": "v1.13.1",
-   "score": 6.0004,
+   "score": 6.0007,
    "safety": {
     "vt": null,
     "attested": false,
@@ -12447,7 +12616,7 @@
    "name": "nectarlink",
    "owner": "thtbee",
    "avatarUrl": "https://avatars.githubusercontent.com/u/302257494?v=4",
-   "stars": 9875,
+   "stars": 9952,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -12528,7 +12697,7 @@
     "phone-tools"
    ],
    "cardTag": "v0.1.7",
-   "score": 5.9891,
+   "score": 5.987,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -12552,7 +12721,7 @@
    "name": "RTranslator",
    "owner": "niedev",
    "avatarUrl": "https://avatars.githubusercontent.com/u/32955129?v=4",
-   "stars": 10802,
+   "stars": 10803,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -12639,7 +12808,7 @@
     "privacy"
    ],
    "cardTag": "2.1.5",
-   "score": 5.9116,
+   "score": 5.9062,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -12665,7 +12834,7 @@
    "name": "Lemuroid",
    "owner": "Swordfish90",
    "avatarUrl": "https://avatars.githubusercontent.com/u/6009070?v=4",
-   "stars": 4612,
+   "stars": 4615,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -12759,7 +12928,7 @@
    },
    "themes": [],
    "cardTag": "1.17.0",
-   "score": 5.8599,
+   "score": 5.8547,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -12779,11 +12948,83 @@
    }
   },
   {
+   "repo": "romanvht/ByeByeDPI",
+   "name": "ByeByeDPI",
+   "owner": "romanvht",
+   "avatarUrl": "https://avatars.githubusercontent.com/u/36431458?v=4",
+   "stars": 7579,
+   "license": "GPL-3.0",
+   "topics": [
+    "android",
+    "byedpi"
+   ],
+   "latestTag": "v.1.8.3",
+   "latestDate": "2026-12-10",
+   "apkCount": 5,
+   "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
+   "summaryKo": "기기 안에서 ByeByeDPI를 실행하고 트래픽을 넘겨주는 앱",
+   "notesKo": {
+    "tag": "v.1.8.3",
+    "lines": [
+     "ByeByeDPI v.1.8.3 업데이트입니다.",
+     "전략 테스트 시 호스트 응답 시간이 정렬에 반영됩니다.",
+     "기록에서 저장된 모든 전략 또는 특정 전략을 테스트할 수 있습니다."
+    ]
+   },
+   "screenshots": [
+    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot1.png",
+    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot2.png",
+    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot3.png",
+    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot4.png"
+   ],
+   "card": {
+    "oneLiner": "기기 안에서 ByeByeDPI를 실행하고 트래픽을 넘겨주는 앱",
+    "forWhom": "안드로이드 기기에서 트래픽을 로컬로 우회해 사용하려는 사람",
+    "features": [
+     "기기 켜질 때 서비스 자동 시작 기능",
+     "명령줄 매개변수 목록 저장 기능",
+     "특정 앱만 골라서 터널링 적용 가능"
+    ],
+    "howToStart": [
+     "저장소에서 소스코드를 내려받고 빌드하여 앱을 설치합니다.",
+     "안드로이드 VPN 요청을 한 번 수락합니다.",
+     "필요에 따라 설정을 바꾸어 사용합니다."
+    ],
+    "praise": [],
+    "complaints": [],
+    "cautions": [],
+    "asOf": "2026-12-11",
+    "model": "gemini-flash-lite-latest"
+   },
+   "themes": [
+    "network-vpn"
+   ],
+   "cardTag": "v.1.8.3",
+   "score": 5.8468,
+   "safety": {
+    "vt": {
+     "malicious": 0,
+     "suspicious": 0,
+     "engines": 67,
+     "checkedAt": "2026-12-11",
+     "asset": "ByeByeDPI-v1.8.3-arm64-v8a-release.apk",
+     "sha256": "281eff99dac7b09caf40ddae8f1d4c08f580a8a0f7faf32e2b5448fa524b51ed"
+    },
+    "attested": false,
+    "attestedChecked": true,
+    "trackers": [],
+    "antiFeatures": [],
+    "analyzedTag": "v.1.8.3",
+    "packageName": "io.github.romanvht.byedpi",
+    "certSha256": "77451075acea406406475d74d459883a49a64051faf32e42f718f3f9777a8dfb"
+   }
+  },
+  {
    "repo": "aidlearning/AidLearning-FrameWork",
    "name": "AidLearning-FrameWork",
    "owner": "aidlearning",
    "avatarUrl": "https://avatars.githubusercontent.com/u/49776013?v=4",
-   "stars": 5827,
+   "stars": 5829,
    "license": "NOASSERTION",
    "topics": [
     "aios",
@@ -12884,7 +13125,7 @@
    },
    "themes": [],
    "cardTag": "V2.1.0",
-   "score": 5.8518,
+   "score": 5.8465,
    "safety": {
     "vt": null,
     "attested": false,
@@ -12894,78 +13135,6 @@
     "analyzedTag": null,
     "failedTag": "V2.1.0",
     "failedAt": "2026-12-10"
-   }
-  },
-  {
-   "repo": "romanvht/ByeByeDPI",
-   "name": "ByeByeDPI",
-   "owner": "romanvht",
-   "avatarUrl": "https://avatars.githubusercontent.com/u/36431458?v=4",
-   "stars": 7571,
-   "license": "GPL-3.0",
-   "topics": [
-    "android",
-    "byedpi"
-   ],
-   "latestTag": "v.1.8.3",
-   "latestDate": "2026-12-10",
-   "apkCount": 5,
-   "description": "Приложение локально запускает ByeDPI и перенаправляет весь трафик через него",
-   "summaryKo": "기기 안에서 ByeByeDPI를 실행하고 트래픽을 넘겨주는 앱",
-   "notesKo": {
-    "tag": "v.1.8.3",
-    "lines": [
-     "ByeByeDPI v.1.8.3 업데이트입니다.",
-     "전략 테스트 시 호스트 응답 시간이 정렬에 반영됩니다.",
-     "기록에서 저장된 모든 전략 또는 특정 전략을 테스트할 수 있습니다."
-    ]
-   },
-   "screenshots": [
-    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot1.png",
-    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot2.png",
-    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot3.png",
-    "https://raw.githubusercontent.com/romanvht/ByeByeDPI/master/fastlane/metadata/android/en-US/images/phoneScreenshots/screenshot4.png"
-   ],
-   "card": {
-    "oneLiner": "기기 안에서 ByeByeDPI를 실행하고 트래픽을 넘겨주는 앱",
-    "forWhom": "안드로이드 기기에서 트래픽을 로컬로 우회해 사용하려는 사람",
-    "features": [
-     "기기 켜질 때 서비스 자동 시작 기능",
-     "명령줄 매개변수 목록 저장 기능",
-     "특정 앱만 골라서 터널링 적용 가능"
-    ],
-    "howToStart": [
-     "저장소에서 소스코드를 내려받고 빌드하여 앱을 설치합니다.",
-     "안드로이드 VPN 요청을 한 번 수락합니다.",
-     "필요에 따라 설정을 바꾸어 사용합니다."
-    ],
-    "praise": [],
-    "complaints": [],
-    "cautions": [],
-    "asOf": "2026-12-11",
-    "model": "gemini-flash-lite-latest"
-   },
-   "themes": [
-    "network-vpn"
-   ],
-   "cardTag": "v.1.8.3",
-   "score": 5.8518,
-   "safety": {
-    "vt": {
-     "malicious": 0,
-     "suspicious": 0,
-     "engines": 67,
-     "checkedAt": "2026-12-11",
-     "asset": "ByeByeDPI-v1.8.3-arm64-v8a-release.apk",
-     "sha256": "281eff99dac7b09caf40ddae8f1d4c08f580a8a0f7faf32e2b5448fa524b51ed"
-    },
-    "attested": false,
-    "attestedChecked": true,
-    "trackers": [],
-    "antiFeatures": [],
-    "analyzedTag": "v.1.8.3",
-    "packageName": "io.github.romanvht.byedpi",
-    "certSha256": "77451075acea406406475d74d459883a49a64051faf32e42f718f3f9777a8dfb"
    }
   },
   {
@@ -13035,7 +13204,7 @@
     "privacy"
    ],
    "cardTag": "android/2026.13",
-   "score": 5.8309,
+   "score": 5.8254,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -13059,7 +13228,7 @@
    "name": "LibChecker",
    "owner": "LibChecker",
    "avatarUrl": "https://avatars.githubusercontent.com/u/116417672?v=4",
-   "stars": 7422,
+   "stars": 7426,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -13131,7 +13300,7 @@
     "phone-tools"
    ],
    "cardTag": "2.5.5.1",
-   "score": 5.6678,
+   "score": 5.6626,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -13155,7 +13324,7 @@
    "name": "lawnchair",
    "owner": "LawnchairLauncher",
    "avatarUrl": "https://avatars.githubusercontent.com/u/34144436?v=4",
-   "stars": 14188,
+   "stars": 14193,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -13236,7 +13405,7 @@
    },
    "themes": [],
    "cardTag": "1.2.0.1884",
-   "score": 5.652,
+   "score": 5.6521,
    "safety": {
     "vt": null,
     "attested": false,
@@ -13255,7 +13424,7 @@
    "name": "MaterialDrawer",
    "owner": "mikepenz",
    "avatarUrl": "https://avatars.githubusercontent.com/u/1476232?v=4",
-   "stars": 11647,
+   "stars": 11648,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -13341,7 +13510,7 @@
    "name": "Ehviewer_CN_SXJ",
    "owner": "xiaojieonly",
    "avatarUrl": "https://avatars.githubusercontent.com/u/49278135?v=4",
-   "stars": 30490,
+   "stars": 30524,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -13442,7 +13611,7 @@
     "reading-news"
    ],
    "cardTag": "2.0.2.11",
-   "score": 5.5659,
+   "score": 5.5624,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -13478,7 +13647,7 @@
    "name": "jev-chat-jarvis",
    "owner": "jev-chat",
    "avatarUrl": "https://avatars.githubusercontent.com/u/332283779?v=4",
-   "stars": 8656,
+   "stars": 8663,
    "license": "MIT",
    "topics": [
     "accessibility-service",
@@ -13559,7 +13728,7 @@
    },
    "themes": [],
    "cardTag": "v1.7",
-   "score": 5.5483,
+   "score": 5.5432,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -13585,7 +13754,7 @@
    "name": "FractalAndroid",
    "owner": "Fractal-Compute-Orchestrations",
    "avatarUrl": "https://avatars.githubusercontent.com/u/283891358?v=4",
-   "stars": 4809,
+   "stars": 4807,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -13646,7 +13815,7 @@
    },
    "themes": [],
    "cardTag": "v1.0.0",
-   "score": 5.5068,
+   "score": 5.5011,
    "safety": {
     "vt": null,
     "attested": false,
@@ -13779,7 +13948,7 @@
    "name": "InstallerX-Revived",
    "owner": "wxxsfxyzm",
    "avatarUrl": "https://avatars.githubusercontent.com/u/65166044?v=4",
-   "stars": 8026,
+   "stars": 8048,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -13849,7 +14018,7 @@
     "phone-tools"
    ],
    "cardTag": "26.09",
-   "score": 5.4881,
+   "score": 5.4838,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -13873,7 +14042,7 @@
    "name": "florisboard",
    "owner": "florisboard",
    "avatarUrl": "https://avatars.githubusercontent.com/u/63373248?v=4",
-   "stars": 8852,
+   "stars": 8853,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -13990,7 +14159,7 @@
    "name": "Telegram-X",
    "owner": "TGX-Android",
    "avatarUrl": "https://avatars.githubusercontent.com/u/77549562?v=4",
-   "stars": 6344,
+   "stars": 6349,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -14032,7 +14201,7 @@
    },
    "themes": [],
    "cardTag": "v0.29.1.1817",
-   "score": 5.4463,
+   "score": 5.4411,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -14058,7 +14227,7 @@
    "name": "animeko",
    "owner": "open-ani",
    "avatarUrl": "https://avatars.githubusercontent.com/u/166622089?v=4",
-   "stars": 22598,
+   "stars": 22609,
    "license": "AGPL-3.0",
    "topics": [
     "android",
@@ -14162,7 +14331,7 @@
     "downloaders"
    ],
    "cardTag": "v6.4.1",
-   "score": 5.3943,
+   "score": 5.3906,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -14198,7 +14367,7 @@
    "name": "espeak-ng",
    "owner": "espeak-ng",
    "avatarUrl": "https://avatars.githubusercontent.com/u/16214005?v=4",
-   "stars": 7109,
+   "stars": 7110,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -14284,7 +14453,7 @@
    "name": "mihon",
    "owner": "mihonapp",
    "avatarUrl": "https://avatars.githubusercontent.com/u/156513628?v=4",
-   "stars": 26208,
+   "stars": 26231,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -14375,7 +14544,7 @@
     "reading-news"
    ],
    "cardTag": "v0.21.3",
-   "score": 5.3473,
+   "score": 5.3437,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -14411,7 +14580,7 @@
    "name": "AboutLibraries",
    "owner": "mikepenz",
    "avatarUrl": "https://avatars.githubusercontent.com/u/1476232?v=4",
-   "stars": 4529,
+   "stars": 4530,
    "license": "Apache-2.0",
    "topics": [
     "aboutlibraries",
@@ -14487,7 +14656,7 @@
    },
    "themes": [],
    "cardTag": "15.3.0",
-   "score": 5.3109,
+   "score": 5.3055,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -14511,7 +14680,7 @@
    "name": "Mika",
    "owner": "wangzan101",
    "avatarUrl": "https://avatars.githubusercontent.com/u/102038245?v=4",
-   "stars": 11426,
+   "stars": 11474,
    "license": "Apache-2.0",
    "topics": [
     "accessibility",
@@ -14523,17 +14692,15 @@
     "llm",
     "mobile-agent"
    ],
-   "latestTag": "v0.1.61",
-   "latestDate": "2026-12-14",
+   "latestTag": "v0.1.65",
+   "latestDate": "2026-12-16",
    "apkCount": 2,
    "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
-   "summaryKo": "안드로이드에서 백그라운드로 앱을 조작하고 일을 처리하는 AI 비서",
+   "summaryKo": "스마트폰을 대신 조작해 주는 오픈소스 AI 비서 앱",
    "notesKo": {
-    "tag": "v0.1.61",
+    "tag": "v0.1.65",
     "lines": [
-     "서비스로더 디렉토리와 더 많은 이미지 및 비디오 서비스를 추가했습니다.",
-     "권한 페이지 및 폰 조작 설정 안내를 개선했습니다.",
-     "입력창 및 모델 선택 관련 버그를 수정했습니다."
+     "새로운 대화 시작 화면의 디자인이 깔끔하게 개선되었습니다."
     ]
    },
    "screenshots": [
@@ -14543,68 +14710,62 @@
     "https://raw.githubusercontent.com/wangzan101/Mika/HEAD/docs/media/readme/web-compare-phones.webp"
    ],
    "card": {
-    "oneLiner": "안드로이드에서 백그라운드로 앱을 조작하고 일을 처리하는 AI 비서",
-    "forWhom": "스마트폰 작업을 음성이나 문장으로 자동화하고 싶은 사용자",
+    "oneLiner": "스마트폰을 대신 조작해 주는 오픈소스 AI 비서 앱",
+    "forWhom": "스마트폰 작업을 AI에게 맡기고 싶은 안드로이드 사용자",
     "features": [
-     "말 한마디로 숨은 화면에서 앱 조작과 웹 검색 수행",
-     "사진, 영상 생성 및 파이썬을 활용한 파일 계산 처리",
-     "전화 통화 자동 응답 및 정해진 시간에 실행되는 예약 작업"
+     "배경 화면에서 앱 조작과 웹 서핑 수행",
+     "사진과 문서 처리 및 자동화 작업 실행",
+     "전화 자동 응대와 요약 제공"
     ],
     "howToStart": [
-     "최신 APK 파일을 내려받아 기기에 설치합니다.",
-     "설정에서 사용할 AI 서비스와 모델을 연결합니다.",
-     "원하는 작업을 말하거나 입력해 비서를 시작합니다."
+     "최신 릴리스에서 APK 파일을 내려받아 설치합니다.",
+     "원하는 AI 모델과 연결 설정을 마칩니다.",
+     "채팅이나 둥근 상자를 통해 필요한 작업을 말로 지시합니다."
     ],
     "praise": [
      {
-      "text": "딥시크를 사용할 때 챗봇이 회신하지 못하고 멈추는 문제가 발생합니다.",
-      "source": "GitHub 이슈 #1382",
-      "url": "https://github.com/wangzan101/Mika/issues/1382",
-      "date": "2026-12-14",
+      "text": "음성 기능이 켜져 있을 때 음성 준비가 느리면 앱이 멈출 수 있습니다.",
+      "source": "GitHub 이슈 #1403",
+      "url": "https://github.com/wangzan101/Mika/issues/1403",
+      "date": "2026-12-15",
       "old": false
      },
      {
-      "text": "메시지를 보낸 후 로딩 중 상태에서 멈추고 답장하지 못하는 현상이 있습니다.",
-      "source": "GitHub 이슈 #1381",
-      "url": "https://github.com/wangzan101/Mika/issues/1381",
-      "date": "2026-12-14",
+      "text": "일부 기기에서 락스크린 자동 해제 시 키가 지원되지 않는 문제가 있습니다.",
+      "source": "GitHub 이슈 #1404",
+      "url": "https://github.com/wangzan101/Mika/issues/1404",
+      "date": "2026-12-15",
       "old": false
      }
     ],
     "complaints": [
      {
-      "text": "앱 안에서 모델을 바로 바꾸지 못하고 설정에 들어가야 해서 번거롭습니다.",
-      "source": "GitHub 이슈 #247",
-      "url": "https://github.com/wangzan101/Mika/issues/247",
-      "date": "2026-11-02",
+      "text": "메시지를 보냈을 때 한참 생각하다가 답변을 주지 못하는 현상이 있습니다.",
+      "source": "GitHub 이슈 #1381",
+      "url": "https://github.com/wangzan101/Mika/issues/1381",
+      "date": "2026-12-14",
       "old": false
      },
      {
-      "text": "설정 메뉴가 많아져서 원하는 기능을 찾기 어렵습니다.",
-      "source": "GitHub 이슈 #828",
-      "url": "https://github.com/wangzan101/Mika/issues/828",
-      "date": "2026-11-23",
+      "text": "디딥식 모델을 사용할 때 앱 내에서 대화가 제대로 이어지지 않을 때가 있습니다.",
+      "source": "GitHub 이슈 #1382",
+      "url": "https://github.com/wangzan101/Mika/issues/1382",
+      "date": "2026-12-14",
       "old": false
      }
     ],
     "cautions": [
      {
-      "text": "일부 비공식 복제 저장소의 스크립트에 악성 코드가 포함된 경우가 있어 주의해야 합니다.",
+      "text": "복제된 일부 비공식 저장소의 스크립트에 악성 코드가 포함된 사례가 있으므로 공식 저장소에서만 설치해야 합니다.",
       "url": "https://github.com/wangzan101/Mika/issues/250"
-     },
-     {
-      "text": "무선 디버깅을 통한 권한 설정 과정이 번거로울 수 있습니다.",
-      "url": "https://github.com/wangzan101/Mika/issues/17"
      }
     ],
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-16",
     "model": "gemini-flash-lite-latest"
    },
-   "themes": [
-    "phone-tools"
-   ],
-   "cardTag": "v0.1.60",
-   "score": 5.2867,
+   "themes": [],
+   "cardTag": "v0.1.65",
+   "score": 5.2919,
    "safety": {
     "vt": null,
     "attested": false,
@@ -14619,7 +14780,7 @@
      "추적",
      "구글 서비스 필요"
     ],
-    "analyzedTag": "v0.1.61",
+    "analyzedTag": "v0.1.65",
     "packageName": "com.wangzan101.mika",
     "certSha256": "83a8dbc6ba68887997fe1842529e879eb68b1c2c39482ced4e3455e0596f27d2"
    }
@@ -14629,7 +14790,7 @@
    "name": "rikkahub",
    "owner": "rikkahub",
    "avatarUrl": "https://avatars.githubusercontent.com/u/211976783?v=4",
-   "stars": 9566,
+   "stars": 9588,
    "license": "AGPL-3.0",
    "topics": [
     "agent",
@@ -14722,7 +14883,7 @@
    },
    "themes": [],
    "cardTag": "3.4.0",
-   "score": 5.225,
+   "score": 5.2219,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -14758,7 +14919,7 @@
    "name": "Bluetooth-LE-Spam",
    "owner": "simondankelmann",
    "avatarUrl": "https://avatars.githubusercontent.com/u/5880491?v=4",
-   "stars": 5042,
+   "stars": 5043,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -14848,7 +15009,7 @@
    },
    "themes": [],
    "cardTag": "v1.0.9",
-   "score": 5.2027,
+   "score": 5.2028,
    "safety": {
     "vt": null,
     "attested": false,
@@ -14865,7 +15026,7 @@
    "name": "orgzly-android",
    "owner": "orgzly",
    "avatarUrl": "https://avatars.githubusercontent.com/u/10672741?v=4",
-   "stars": 2822,
+   "stars": 2821,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -14943,7 +15104,7 @@
     "notes-tasks"
    ],
    "cardTag": "v1.8.11",
-   "score": 5.1973,
+   "score": 5.1917,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -14967,7 +15128,7 @@
    "name": "Cashew",
    "owner": "jameskokoska",
    "avatarUrl": "https://avatars.githubusercontent.com/u/50821962?v=4",
-   "stars": 4891,
+   "stars": 4894,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -15033,7 +15194,7 @@
    },
    "themes": [],
    "cardTag": "5.3.4+396",
-   "score": 5.1895,
+   "score": 5.1898,
    "safety": {
     "vt": null,
     "attested": false,
@@ -15157,7 +15318,7 @@
    "name": "File-Manager",
    "owner": "FossifyOrg",
    "avatarUrl": "https://avatars.githubusercontent.com/u/152776864?v=4",
-   "stars": 1946,
+   "stars": 1949,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -15221,7 +15382,7 @@
     "files-photos"
    ],
    "cardTag": "1.6.5",
-   "score": 5.1579,
+   "score": 5.153,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -15245,7 +15406,7 @@
    "name": "Bangumi",
    "owner": "czy0729",
    "avatarUrl": "https://avatars.githubusercontent.com/u/13514316?v=4",
-   "stars": 6347,
+   "stars": 6345,
    "license": "MIT",
    "topics": [
     "android",
@@ -15337,7 +15498,7 @@
    },
    "themes": [],
    "cardTag": "8.42.4",
-   "score": 5.062,
+   "score": 5.0581,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -15368,7 +15529,7 @@
    "name": "keepass2android",
    "owner": "PhilippC",
    "avatarUrl": "https://avatars.githubusercontent.com/u/5421734?v=4",
-   "stars": 6483,
+   "stars": 6486,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -15427,7 +15588,7 @@
     "security-auth"
    ],
    "cardTag": "v1.16-r2",
-   "score": 5.0608,
+   "score": 5.0571,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -15459,7 +15620,7 @@
    "name": "tasks",
    "owner": "tasks",
    "avatarUrl": "https://avatars.githubusercontent.com/u/9398829?v=4",
-   "stars": 5877,
+   "stars": 5879,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -15535,7 +15696,7 @@
     "notes-tasks"
    ],
    "cardTag": "15.14.2",
-   "score": 5.0309,
+   "score": 5.0272,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -15566,7 +15727,7 @@
    "name": "ImageToolbox",
    "owner": "T8RIN",
    "avatarUrl": "https://avatars.githubusercontent.com/u/52178347?v=4",
-   "stars": 16081,
+   "stars": 16091,
    "license": "Apache-2.0",
    "topics": [
     "ai",
@@ -15657,7 +15818,7 @@
     "files-photos"
    ],
    "cardTag": "4.2.0",
-   "score": 5.0032,
+   "score": 4.9995,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -15777,7 +15938,7 @@
    },
    "themes": [],
    "cardTag": "v8.4.0",
-   "score": 4.9715,
+   "score": 4.9677,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -15892,7 +16053,7 @@
    "name": "AndroidProject",
    "owner": "getActivity",
    "avatarUrl": "https://avatars.githubusercontent.com/u/28616817?v=4",
-   "stars": 6926,
+   "stars": 6925,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -15997,7 +16158,7 @@
    },
    "themes": [],
    "cardTag": "17.0",
-   "score": 4.8891,
+   "score": 4.8852,
    "safety": {
     "vt": null,
     "attested": false,
@@ -16025,7 +16186,7 @@
    "name": "revanced-manager",
    "owner": "ReVanced",
    "avatarUrl": "https://avatars.githubusercontent.com/u/101597779?v=4",
-   "stars": 30449,
+   "stars": 30457,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -16097,7 +16258,7 @@
     "phone-tools"
    ],
    "cardTag": "v2.6.0",
-   "score": 4.6948,
+   "score": 4.691,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -16128,7 +16289,7 @@
    "name": "VPNHotspot",
    "owner": "Mygod",
    "avatarUrl": "https://avatars.githubusercontent.com/u/3511321?v=4",
-   "stars": 6896,
+   "stars": 6898,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -16208,7 +16369,7 @@
     "network-vpn"
    ],
    "cardTag": "v3.0.8",
-   "score": 4.6192,
+   "score": 4.6155,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -16244,7 +16405,7 @@
    "name": "shadowsocks-android",
    "owner": "shadowsocks",
    "avatarUrl": "https://avatars.githubusercontent.com/u/3006190?v=4",
-   "stars": 36891,
+   "stars": 36892,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -16308,7 +16469,7 @@
     "network-vpn"
    ],
    "cardTag": "v5.3.5-nightly",
-   "score": 4.4655,
+   "score": 4.4617,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -16344,7 +16505,7 @@
    "name": "SmsForwarder",
    "owner": "pppscn",
    "avatarUrl": "https://avatars.githubusercontent.com/u/5105854?v=4",
-   "stars": 29614,
+   "stars": 29627,
    "license": "BSD-2-Clause",
    "topics": [
     "android",
@@ -16446,7 +16607,7 @@
     "phone-tools"
    ],
    "cardTag": "v3.5.0",
-   "score": 4.4141,
+   "score": 4.4104,
    "safety": {
     "vt": {
      "malicious": 14,
@@ -16591,7 +16752,7 @@
    "name": "MifareClassicTool",
    "owner": "ikarus23",
    "avatarUrl": "https://avatars.githubusercontent.com/u/1389516?v=4",
-   "stars": 6637,
+   "stars": 6641,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -16637,7 +16798,7 @@
    },
    "themes": [],
    "cardTag": "v4.3.1",
-   "score": 4.0467,
+   "score": 4.0415,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -16769,7 +16930,7 @@
    "name": "komikku",
    "owner": "komikku-app",
    "avatarUrl": "https://avatars.githubusercontent.com/u/160299335?v=4",
-   "stars": 5167,
+   "stars": 5170,
    "license": "Apache-2.0",
    "topics": [
     "android",
@@ -16847,7 +17008,7 @@
     "reading-news"
    ],
    "cardTag": "v1.14.2",
-   "score": 3.9609,
+   "score": 3.9573,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -16887,7 +17048,7 @@
    "name": "GoGoGo",
    "owner": "ZCShou",
    "avatarUrl": "https://avatars.githubusercontent.com/u/8591065?v=4",
-   "stars": 12125,
+   "stars": 12135,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -16976,7 +17137,7 @@
    },
    "themes": [],
    "cardTag": "ReleaseV1.12.3",
-   "score": 3.9086,
+   "score": 3.9089,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -17011,7 +17172,7 @@
    "name": "Android-DataBackup",
    "owner": "XayahSuSuSu",
    "avatarUrl": "https://avatars.githubusercontent.com/u/44322170?v=4",
-   "stars": 7704,
+   "stars": 7703,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -17076,7 +17237,7 @@
     "phone-tools"
    ],
    "cardTag": "2.0.12",
-   "score": 3.8868,
+   "score": 3.8867,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -17100,7 +17261,7 @@
    "name": "flutter_deer",
    "owner": "simplezhli",
    "avatarUrl": "https://avatars.githubusercontent.com/u/12456431?v=4",
-   "stars": 8631,
+   "stars": 8629,
    "license": "Apache-2.0",
    "topics": [
     "amap",
@@ -17205,7 +17366,7 @@
    },
    "themes": [],
    "cardTag": "1.3.2",
-   "score": 3.8053,
+   "score": 3.8052,
    "safety": {
     "vt": null,
     "attested": false,
@@ -17229,7 +17390,7 @@
    "name": "OuterTune",
    "owner": "OuterTune",
    "avatarUrl": "https://avatars.githubusercontent.com/u/197739581?v=4",
-   "stars": 5480,
+   "stars": 5483,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -17293,7 +17454,7 @@
     "downloaders"
    ],
    "cardTag": "v0.10.1",
-   "score": 3.7608,
+   "score": 3.7555,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -17431,7 +17592,7 @@
    "name": "InnerTune",
    "owner": "z-huang",
    "avatarUrl": "https://avatars.githubusercontent.com/u/39427017?v=4",
-   "stars": 6166,
+   "stars": 6165,
    "license": "GPL-3.0",
    "topics": [
     "android",
@@ -17525,7 +17686,7 @@
     "ad-free-media"
    ],
    "cardTag": "v0.5.10",
-   "score": 3.7031,
+   "score": 3.703,
    "safety": {
     "vt": null,
     "attested": false,
@@ -17554,7 +17715,7 @@
    "name": "Aliucord",
    "owner": "Aliucord",
    "avatarUrl": "https://avatars.githubusercontent.com/u/78881422?v=4",
-   "stars": 4957,
+   "stars": 4960,
    "license": "OSL-3.0",
    "topics": [
     "android",
@@ -17623,7 +17784,7 @@
    },
    "themes": [],
    "cardTag": "1.2.0",
-   "score": 3.6953,
+   "score": 3.6956,
    "safety": {
     "vt": null,
     "attested": false,
@@ -17640,7 +17801,7 @@
    "name": "JKVideo",
    "owner": "tiajinsha",
    "avatarUrl": "https://avatars.githubusercontent.com/u/49967568?v=4",
-   "stars": 5008,
+   "stars": 5007,
    "license": "MIT",
    "topics": [
     "android",
@@ -17689,7 +17850,7 @@
    },
    "themes": [],
    "cardTag": "v1.0.19",
-   "score": 3.1575,
+   "score": 3.1536,
    "safety": {
     "vt": {
      "malicious": 1,
@@ -17797,7 +17958,7 @@
     "notes-tasks"
    ],
    "cardTag": "1.7.0",
-   "score": 2.9804,
+   "score": 2.9749,
    "safety": {
     "vt": {
      "malicious": 0,
@@ -17899,7 +18060,7 @@
     "privacy"
    ],
    "cardTag": "1.5.0",
-   "score": 2.9596,
+   "score": 2.9541,
    "safety": {
     "vt": {
      "malicious": 0,
