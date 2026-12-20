@@ -1547,9 +1547,9 @@
   "vt": {
    "malicious": 0,
    "suspicious": 0,
-   "engines": 57
+   "engines": 67
   },
-  "vtAt": "2026-11-20",
+  "vtAt": "2026-12-21",
   "attested": false,
   "attAt": "2026-12-20"
  },
@@ -1639,11 +1639,11 @@
   "vt": {
    "malicious": 0,
    "suspicious": 0,
-   "engines": 67
+   "engines": 61
   },
-  "vtAt": "2026-11-20",
+  "vtAt": "2026-12-21",
   "attested": false,
-  "attAt": "2026-11-20"
+  "attAt": "2026-12-21"
  },
  "9ef0f9c4a1b5dc1d0749ccb3ba4641644e1dbf48394e67dde856b106b7969b47": {
   "vt": {
@@ -3821,7 +3821,7 @@
  },
  "1474997227d2dc8187e5648810748a3e65aeacd343aca7ca4ba5e12ed33a60a2": {
   "vt": null,
-  "vtAt": "2026-12-20",
+  "vtAt": "2026-12-21",
   "attested": false,
   "attAt": "2026-12-15"
  },
@@ -3934,8 +3934,12 @@
   "attAt": "2026-12-15"
  },
  "dadeab039f3331b892581b5b947181dbadfa9073a3330ea5f2f325533ec3f3e4": {
-  "vt": null,
-  "vtAt": "2026-12-20",
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 62
+  },
+  "vtAt": "2026-12-21",
   "attested": false,
   "attAt": "2026-12-15"
  },
@@ -3957,7 +3961,7 @@
  },
  "dd4e892ffd6e76acf97acad6c41ea0be0249ba4d0a7a27adee24715b94597e9b": {
   "vt": null,
-  "vtAt": "2026-12-20",
+  "vtAt": "2026-12-21",
   "attested": false,
   "attAt": "2026-12-16"
  },
@@ -4299,7 +4303,7 @@
  },
  "78a4f790d40911c5ffe52d85721eef3170baa6f4ccacc3dc49ae79d02fd03b83": {
   "vt": null,
-  "vtAt": "2026-12-20",
+  "vtAt": "2026-12-21",
   "attested": true,
   "attAt": "2026-12-20"
  },
@@ -4325,13 +4329,13 @@
  },
  "9c3d5f2e146d2f6ea83d364f4f578c75a09160905911daa867feccc12f610462": {
   "vt": null,
-  "vtAt": "2026-12-20",
+  "vtAt": "2026-12-21",
   "attested": false,
   "attAt": "2026-12-20"
  },
  "286703b719d59f03ff62fcf5abcffe7229f681895538ab7b7f687f80e7e60540": {
   "vt": null,
-  "vtAt": "2026-12-20",
+  "vtAt": "2026-12-21",
   "attested": false,
   "attAt": "2026-12-20"
  },
@@ -4344,5 +4348,97 @@
   "vtAt": "2026-12-20",
   "attested": true,
   "attAt": "2026-12-20"
+ },
+ "3273e6785ff06ad562eb89f56f407e17c40c53b96053cc9a7d87526173e4562e": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 66
+  },
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
+ },
+ "361ebd0249c2aecfafa73e65a093e602671bfc642739cb9f9214083ea13e620b": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 61
+  },
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
+ },
+ "7e79eeac2a7acd13d91ce04d9aef27e8ba4681f3681553643d53ae4fefec78a3": {
+  "vt": null,
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
+ },
+ "f02c017d4e699a0bc22be8bc98c33d8cf8694985e5a07a2baf73323385f31720": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 60
+  },
+  "vtAt": "2026-12-21",
+  "attested": true,
+  "attAt": "2026-12-21"
+ },
+ "56cd0a6eda599b8870aeb70e1873f9a0891e05b2ada9eca73c94ccd951321038": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 64
+  },
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
+ },
+ "6cd7beaa0399cff0ba1f8ea90932d3069dfcf75e6becc447e1369ab57b3f5e7c": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 66
+  },
+  "vtAt": "2026-12-21",
+  "attested": true,
+  "attAt": "2026-12-21"
+ },
+ "30ddcf8a6620320bb6aabe49a798392ad01810d7aa01bf557782d9a232c3c0ee": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 66
+  },
+  "vtAt": "2026-12-21",
+  "attested": true,
+  "attAt": "2026-12-21"
+ },
+ "6043912dee23c5cd89b1b766f4b50637152d10f0ea32f9d046be157655405c7b": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 67
+  },
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
+ },
+ "9418df49fe740b52ed3a1a5f161bc1513d8eee6bd560d4de4ea2feef5c4730a2": {
+  "vt": {
+   "malicious": 0,
+   "suspicious": 0,
+   "engines": 67
+  },
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
+ },
+ "e43cb54dd49337a38d7d505e85aab724da2e5508ffaf6973047308055c091db7": {
+  "vt": null,
+  "vtAt": "2026-12-21",
+  "attested": false,
+  "attAt": "2026-12-21"
  }
 }
