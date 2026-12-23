@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "repo": "rustdesk/rustdesk"
- },
- {
   "date": "2026-12-11",
   "repo": "Predidit/Kazumi"
  },
@@ -54,5 +50,9 @@
  {
   "date": "2026-12-23",
   "repo": "mornyeapp/Mornye"
+ },
+ {
+  "date": "2026-12-24",
+  "repo": "organicmaps/organicmaps"
  }
 ]
