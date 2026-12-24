@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "repo": "Predidit/Kazumi"
- },
- {
   "date": "2026-12-12",
   "repo": "super-productivity/super-productivity"
  },
@@ -54,5 +50,9 @@
  {
   "date": "2026-12-24",
   "repo": "organicmaps/organicmaps"
+ },
+ {
+  "date": "2026-12-25",
+  "repo": "maxrave-dev/SimpMusic"
  }
 ]
