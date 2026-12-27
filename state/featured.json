@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "repo": "bitwarden/android"
- },
- {
   "date": "2026-12-15",
   "repo": "lollipopkit/flutter_server_box"
  },
@@ -54,5 +50,9 @@
  {
   "date": "2026-12-27",
   "repo": "Predidit/Kazumi"
+ },
+ {
+  "date": "2026-12-28",
+  "repo": "yuliskov/SmartTube"
  }
 ]
