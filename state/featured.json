@@ -1,9 +1,5 @@
 [
  {
-  "date": "2026-12-19",
-  "repo": "Minireel/HGhub"
- },
- {
   "date": "2026-12-20",
   "repo": "tiann/iDroid"
  },
@@ -54,5 +50,9 @@
  {
   "date": "2027-01-01",
   "repo": "team-spotube/spotube"
+ },
+ {
+  "date": "2027-01-02",
+  "repo": "GopeedLab/gopeed"
  }
 ]
